@@ -125,7 +125,9 @@ code { font: inherit; color: var(--ink); background: var(--panel); border: 1px s
 .brand + .theme-btn, .brand + .lang { margin-left: auto; }
 .menu-btn .menu-label::before { content: "[ "; color: var(--dim); }
 .menu-btn .menu-label::after { content: " ]"; color: var(--dim); }
-.theme-btn .theme-label::before { content: "◐ "; color: var(--acc); }
+/* theme icon: drawn like the language globe (16px, 2px stroke, amber) */
+.theme-btn { display: inline-flex; align-items: center; gap: 6px; }
+.theme-btn .theme-icon { width: 16px; height: 16px; flex: 0 0 16px; color: var(--acc); }
 
 /* language switcher: a native <details>, closed by site.js on outside click and Esc */
 .lang { position: relative; }
@@ -160,8 +162,7 @@ code { font: inherit; color: var(--ink); background: var(--panel); border: 1px s
   html.menu-open { overflow: hidden; }
 }
 @media (max-width: 600px) {
-  .theme-btn .theme-label { font-size: 0; }
-  .theme-btn .theme-label::before { content: "◐"; font-size: 15px; }
+  .theme-btn .theme-label { display: none; }
 }
 @media (max-width: 480px) {
   .brand .b-host { display: none; }
