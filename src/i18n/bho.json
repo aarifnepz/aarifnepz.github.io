@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "name": "भोजपुरी",
+    "og_locale": "bho_IN",
+    "course_path": "",
+    "title": "Mahammad Aarif Ansari · System आ Network Administrator",
+    "description": "Mahammad Aarif Ansari, इस्तांबुल में System आ Network Administrator: servers, campus networks, Active Directory, firewalls, backups आ करके सीखे वाला IT guides।",
+    "og_description": "Istanbul Ticaret University में servers, campus networks, Active Directory, firewalls आ backups, संगे-संगे अपना set up कइल systems पर करके सीखे वाला guides।",
+    "og_image_alt": "एगो terminal window: whoami, Mahammad Aarif Ansari, System आ Network Administrator।"
+  },
+  "og": {
+    "role": "System आ Network Administrator",
+    "line1": "servers · campus networks · Active Directory",
+    "line2": "firewalls · backups · self-hosted AI"
+  },
+  "ui": {
+    "skip": "सीधे content पर जाईं",
+    "home_aria": "Mahammad Aarif Ansari, home",
+    "nav_aria": "हिस्सा",
+    "menu": "menu",
+    "lang_label": "भाषा",
+    "theme_dark": "dark",
+    "theme_light": "light",
+    "theme_system": "system",
+    "theme_aria": "Color theme: {cur}। {next} पर बदलीं।",
+    "to_top": "ऊपर चलीं"
+  },
+  "nav": {
+    "experience": "अनुभव",
+    "skills": "हुनर",
+    "guides": "गाइड",
+    "infra": "infra",
+    "projects": "प्रोजेक्ट",
+    "contact": "संपर्क"
+  },
+  "hero": {
+    "role": "System आ Network Administrator",
+    "location": "इस्तांबुल, तुर्की",
+    "lede": "Istanbul Ticaret University में servers, campus network आ user access के जिम्मा हमरे पर बा: routers, switches आ firewalls, Windows Server आ Active Directory, backup आ recovery। यूनिवर्सिटी के AI assistants के ओकरे आपन servers पर चलावे के काम भी हमहीं सँभारीले, आ जवन systems हम set up करीले, ओकर करके सीखे वाला guides लिखीले।",
+    "btn_exp": "अनुभव"
+  },
+  "status": {
+    "aria": "अबहीं के ओहदा",
+    "service_label": "सेवा",
+    "service_desc": "system आ network administration",
+    "loaded": "Istanbul Ticaret University, IT बिभाग",
+    "active_since": "जनवरी 2022 से",
+    "role": "AI Engineer &amp; System Administrator, नवंबर 2025 से",
+    "tasks": "servers · campus network · AD &amp; accounts · firewalls · backups · local AI",
+    "docs_after": ", Active Directory के मुफत course"
+  },
+  "m": {
+    "jan": "जनवरी",
+    "jun": "जून",
+    "jul": "जुलाई",
+    "sep": "सितंबर",
+    "nov": "नवंबर"
+  },
+  "exp": {
+    "h": "अनुभव",
+    "now": "आज ले",
+    "j1": {
+      "title": "AI Engineer &amp; System Administrator",
+      "org": "Istanbul Ticaret University, IT बिभाग · इस्तांबुल",
+      "b1": "सगरी campus में यूनिवर्सिटी के servers, campus network आ IT systems चलावल: routers, switches, firewalls, wired आ wireless networks।",
+      "b2": "User accounts, permissions आ access policies के देखरेख; RDP आ remote support tools से staff के endpoints पर दूरे से मदद।",
+      "b3": "Systems के secure आ चालू राखल: firewall rules, access control, bandwidth management, updates, backups, data recovery आ disaster recovery planning।",
+      "b4": "Computer labs आ ERP, LMS जइसन पूरा यूनिवर्सिटी के platforms के देखरेख; पढ़ावे वाला लोग आ staff के training।",
+      "b5": "बिना cloud AI API के, यूनिवर्सिटी के AI services ओकरे आपन servers पर: एगो RAG knowledge assistant आ staff खातिर private assistant TicaretGPT।",
+      "b6": "Data processing, web scraping आ documents से जानकारी निकाले खातिर Python automation।"
+    },
+    "j2": {
+      "title": "IT Assistant",
+      "org": "Istanbul Ticaret University · बैचलर के पढ़ाई के संगे-संगे",
+      "b1": "एगो नया campus के wired आ wireless network के design आ deployment कइनी: routers, switches, firewalls आ campus network services।",
+      "b2": "Internet access आ local resource sharing खातिर secure network वाला, पूरा साज-सामान से लैस computer lab तइयार कइनी।",
+      "b3": "User accounts, permissions आ access policies के देखरेख कइनी, आ RDP से remote support दिहनी।",
+      "b4": "Hardware आ software upgrades, troubleshooting, backups, data recovery आ disaster recovery planning सँभरनी।",
+      "b5": "पूरा यूनिवर्सिटी में ERP आ LMS लागू करे में हाथ बँटवनी आ users के training दिहनी।"
+    },
+    "j3": {
+      "title": "IT Officer",
+      "org": "Helf Informatics · काठमांडू, नेपाल",
+      "b1": "कई गो अस्पताल आ स्वास्थ्य केंद्र में hospital software systems लगवनी आ ओकर देखरेख कइनी।",
+      "b2": "मौका पर जाके technical support दिहनी, आ डॉक्टर-नर्स लोग के software चलावे के सिखवनी।"
+    },
+    "j4": {
+      "title": "Junior Web Developer",
+      "org": "Brownfield Technologies · बीरगंज, नेपाल",
+      "b1": "HTML, CSS, JavaScript आ PHP से responsive websites बनवनी, backend आ database के काम समेत।"
+    }
+  },
+  "skills": {
+    "h": "हुनर",
+    "network": "network",
+    "systems": "systems",
+    "security": "security",
+    "operations": "operations",
+    "also": "; एकरा अलावा",
+    "automation": "automation",
+    "local_ai": "local AI",
+    "web": "web",
+    "network_items": "<li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>VLANs</li><li>VPN</li><li>wired &amp; wireless deployment</li><li>network monitoring</li>",
+    "systems_items": "<li>Windows Server</li><li>Active Directory</li><li>Microsoft 365</li><li>Linux (Ubuntu, Kali)</li><li>macOS</li><li>ERP &amp; LMS platforms</li>",
+    "security_items": "<li>firewall rules</li><li>access control</li><li>endpoint security</li><li>anti-virus &amp; spam protection</li><li>vulnerability assessment</li>",
+    "operations_items": "<li>backup &amp; disaster recovery</li><li>user accounts &amp; permissions</li><li>helpdesk</li><li>remote support: RDP, TeamViewer, AnyDesk, RustDesk</li>",
+    "automation_items": "<li>Python</li><li>Bash</li><li>Docker</li><li>Git &amp; GitHub Actions</li>"
+  },
+  "guides": {
+    "h": "गाइड",
+    "bar": "10 stages · 6 भाषा",
+    "intro": "एगो मुफत, करके सीखे वाला course: अपना PC पर Hyper-V lab में सुरुए से on-premises Active Directory बनाईं, ओकरा के secure करीं, फेर Entra Connect से Microsoft 365 से जोड़ीं। हर stage में चलावे वाला commands, कवन output आवे के चाहीं, troubleshooting आ एगो छोट quiz बा।",
+    "s1": "<b>Foundations:</b> IP, DNS, DHCP, ports, Windows Server and PowerShell basics",
+    "s2": "<b>Build the lab:</b> Hyper-V, NAT network, the VMs",
+    "s3": "<b>First domain controller:</b> forest, health checks, DNS, time sync",
+    "s4": "<b>Redundancy:</b> DHCP, a second DC, replication, sites",
+    "s5": "<b>Directory objects:</b> OUs, groups (AGDLP), users, delegation",
+    "s6": "<b>Clients and Group Policy:</b> domain join, GPOs, troubleshooting",
+    "s7": "<b>Local admin:</b> UAC and Windows LAPS",
+    "s8": "<b>Secure, back up, operate:</b> admin tiering, auditing, hardening",
+    "s9": "<b>Microsoft 365 hybrid:</b> Entra Connect Sync, licensing, mail DNS",
+    "s10": "<b>What comes next:</b> MFA, Conditional Access, hybrid join, Intune",
+    "avail": "कवना-कवना भाषा में मिली:",
+    "open": "Course खोलीं",
+    "source": "GitHub पर source code"
+  },
+  "infra": {
+    "h": "Infrastructure के काम"
+  },
+  "tgpt": {
+    "tag": "काम चालू बा",
+    "meta": "2026 · Istanbul Ticaret University",
+    "p": "यूनिवर्सिटी के staff खातिर ChatGPT जइसन private assistant। ई यूनिवर्सिटी के आपन servers पर चलेला आ खाली internal network से खुलेला, एही से कवनो data बाहर के कवनो AI API पर ना जाला।",
+    "b1": "vLLM एगो locally hosted model serve करेला, आ nginx के पीछे LibreChat chat interface बा।",
+    "b2": "Staff हमार Flask में लिखल login service से sign in करेला: LDAPS पर Active Directory आ एक बेर चले वाला SMS code, जवन OIDC से LibreChat तक पहुँचेला। दोसर internal tools भी इहे sign-in इस्तेमाल कर सकेला।",
+    "b3": "API keys, हर key के usage logs आ rate limits के संगे।",
+    "diagram_aria": "Diagram: staff nginx तक पहुँचेला, nginx LibreChat serve करेला, LibreChat vLLM इस्तेमाल करेला। LibreChat OIDC से एगो Flask login service के जरिये sign in करावेला, जवन LDAPS पर Active Directory जाँचेला आ SMS code भेजेला।",
+    "caption": "Sign-in आ request के रास्ता"
+  },
+  "rag": {
+    "title": "University AI Knowledge Assistant",
+    "meta": "2025 से · Istanbul Ticaret University",
+    "p": "दाखिला आ कायदा-कानून के सवालन के जवाब खाली जाँचल-परखल यूनिवर्सिटी documents से देवे वाला RAG chatbot। सब कुछ यूनिवर्सिटी के hardware पर चलेला: data बाहर ना जाला, आ कवनो सवाल पर एको पइसा खरचा ना लागे।"
+  },
+  "lab": {
+    "label": "home lab",
+    "title": "Google TV clean-up",
+    "p": "बिना root के, Wi-Fi ADB से एगो Google TV 14 set के दूरे से सँभरनी: ads आ tracking वाला 11 packages disable कइनी, हर एक के कारण लिख के, पहिले full backup लेके, आ हर बदलाव खातिर undo script के संगे। फेर AirPlay receiver आ Jellyfin जोड़नी। एह TV model पर हमार notes <a href='https://github.com/Gathin23/cleanyourtv/pull/3910'>open-source project cleanyourtv में merge भइल</a>।"
+  },
+  "proj": {
+    "h": "साइड प्रोजेक्ट",
+    "legend_public": "source code सबका खातिर खुला",
+    "legend_private": "private भा client के code",
+    "vecta": {
+      "tag": "बन रहल बा",
+      "p": "Taxi आ मरीज ढोवे वाला कंपनियन खातिर fleet आ driver management: dispatch, shifts, invoicing आ driver compliance एके web app में। White-label आ multi-tenant, हर कंपनी खातिर अलगे PostgreSQL database, role-based access, English आ German, आ 135+ automated API tests।"
+    },
+    "schwaben": {
+      "tag": "preview",
+      "p": "बवेरिया के एगो taxi कंपनी खातिर German आ English website। जबले कानून से जरूरी कंपनी के details ना भराई, production build ना चली, आ site strict Content Security Policy आ security headers के संगे छपेला।"
+    },
+    "rehn": {
+      "p": "महँगा furniture बनावे वाला एगो कंपनी खातिर कई पन्ना के showcase website: collection galleries, product search आ contact form। SSL setup आ shared hosting पर deployment भी हमहीं कइनी।"
+    },
+    "ms": {
+      "title": "User and role microservices",
+      "p": "Users आ roles खातिर दू गो .NET 8 services, जवन HttpClient से आपस में बतियावेली, EF Core आ response caching के संगे।"
+    },
+    "aes": {
+      "title": "AES-128, step by step",
+      "p": "Python में AES-128, जवन हर round के बाद state देखावेला: key expansion, SubBytes, ShiftRows, MixColumns। Cryptography के homework हाथ से जाँचे खातिर बनवनी।"
+    },
+    "cyto": {
+      "title": "CytoDeep colony counter",
+      "p": "Lab plate पर bacteria के colonies अपने से गिनेला: Arduino ढक्कन खोलेला, camera plate के फोटो खींचेला, Roboflow model colonies गिनेला आ app CFU/mL निकालेला। Multi-user desktop app नतीजा SQLite में राखेला आ reports बनावेला।"
+    },
+    "fiber": {
+      "title": "Fiber नापे आ काटे वाला मशीन",
+      "p": "Arduino system, जवन rotary encoder से fiber नाप के तय लंबाई में काटेला, LCD आ buzzer alerts के संगे।"
+    },
+    "news": {
+      "title": "Android news app",
+      "p": "NewsAPI.org आ Retrofit पर बनल Java news app, categories आ article view के संगे।"
+    }
+  },
+  "edu": {
+    "h": "पढ़ाई-लिखाई आ भाषा",
+    "msc": "<b>MSc, Computer Engineering</b> (thesis के संगे)",
+    "msc_meta": "Istanbul Ticaret University · 2025 – आज ले",
+    "bsc": "<b>BSc, Computer Engineering</b>",
+    "bsc_meta": "Istanbul Ticaret University · 2021 – 2025",
+    "voc": "<b>Electrical &amp; Electronics</b>, 3 बरिस के vocational programme",
+    "voc_meta": "Malik Sandal Polytechnic, भारत · 2011 – 2014",
+    "l_native_names": "नेपाली, हिंदी, भोजपुरी",
+    "l_native": "महतारी भाषा",
+    "l_en": "अंग्रेजी",
+    "l_tr": "तुर्की",
+    "l_ur": "उर्दू",
+    "l_de": "जर्मन",
+    "l_de_level": "A1, सीखत बानी"
+  },
+  "contact": {
+    "h": "संपर्क",
+    "p": "हमरा से जल्दी बात करे के सबसे बढ़िया रास्ता LinkedIn पर message बा। हमरा कवनो guide में गलती मिलल? ओकरा GitHub repository में issue खोलीं।",
+    "btn": "LinkedIn पर message भेजीं"
+  },
+  "foot": {
+    "privacy": "प्राइवेसी",
+    "source": "Site के source code",
+    "note": "ना cookies, ना tracking। GitHub Pages पर static HTML।",
+    "home": "होम"
+  },
+  "priv": {
+    "title": "प्राइवेसी · Mahammad Aarif Ansari",
+    "description": "ई निजी site का-का जुटावेला: ना cookies, ना analytics, ना कवनो form। Site GitHub Pages पर बा, जवन security खातिर visitors के IP address log कर सकेला।",
+    "og_description": "ई site ना cookies राखेला, ना analytics चलावेला, आ एह में कवनो form नइखे।",
+    "h1": "प्राइवेसी",
+    "updated": "आखिरी बेर बदलल गइल:",
+    "date": "4 दिसंबर 2026",
+    "intro": "ई Mahammad Aarif Ansari के निजी website ह। ई एगो static site ह: एह में ना कवनो account बा, ना form, ना comment, ना पइसा के लेन-देन।",
+    "h_not": "ई site का ना करेला",
+    "not1": "कवनो cookie ना राखेला।",
+    "not2": "कवनो analytics, ads भा tracking scripts ना चलावेला।",
+    "not3": "दोसरा servers से कुछुओ load ना करेला: fonts, styles आ scripts सब एही site से आवेला।",
+    "h_storage": "रउरा browser में का save होला",
+    "storage": "अगर रउआ color theme बदलीं, त रउरा पसंद (dark, light भा system) browser के local storage में <code>theme</code> key से save होला। ई रउरा device से कबो बाहर ना जाला। Site data साफ कइला पर ई मेटा जाला।",
+    "h_hosting": "Hosting",
+    "hosting": "ई site GitHub Pages पर host बा। रउआ जब आइला, त कवनो दोसर web server नियर GitHub के रउरा IP address आ request के details मिलेला, आ ऊ security आ service चलावे खातिर logs राख सकेला। ओह data के जिम्मेदार GitHub बा। अउरी जानकारी खातिर <a href='https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection'>GitHub Pages data collection note</a> आ <a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>GitHub General Privacy Statement</a> (English में) देखीं।",
+    "h_links": "दोसरा sites के links",
+    "links": "LinkedIn, GitHub आ हमरा दोसर projects के links रउआ के अइसन sites पर ले जाला जेकर आपन privacy policy बा।",
+    "h_contact": "संपर्क",
+    "contact": "एह पन्ना के बारे में कुछ पूछे के होखे त हमरा के <a href='https://www.linkedin.com/in/mahammadaarif/'>LinkedIn</a> पर message भेजीं।"
+  },
+  "nf": {
+    "title": "पन्ना ना मिलल · Mahammad Aarif Ansari",
+    "description": "ई पन्ना नइखे। System आ Network Administrator Mahammad Aarif Ansari के home page पर लवटीं, भा AD Hybrid Lab course खोलीं।",
+    "h1": "पन्ना ना मिलल",
+    "p": "एह पता पर कुछुओ नइखे। हो सकेला पन्ना कहीं अउरी चल गइल होखे, भा link में टाइप के गलती होखे।",
+    "home_label": "Home page",
+    "course_label": "AD Hybrid Lab course"
+  }
+}

@@ -1,5 +1,135 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aarifnepz.github.io/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://aarifnepz.github.io/privacy.html</loc><lastmod>2026-12-04</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://aarifnepz.github.io/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/ne/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/tr/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/de/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/hi/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/bho/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/ne/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/tr/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/de/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/hi/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://aarifnepz.github.io/bho/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aarifnepz.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://aarifnepz.github.io/ne/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://aarifnepz.github.io/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aarifnepz.github.io/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://aarifnepz.github.io/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="bho" href="https://aarifnepz.github.io/bho/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aarifnepz.github.io/privacy.html"/>
+  </url>
 </urlset>

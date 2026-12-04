@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "name": "Deutsch",
+    "og_locale": "de_DE",
+    "course_path": "de/",
+    "title": "Mahammad Aarif Ansari · System- und Netzwerkadministration",
+    "description": "Mahammad Aarif Ansari, System- und Netzwerkadministration in Istanbul: Server, Campusnetze, Active Directory, Firewalls, Backups und praxisnahe IT-Anleitungen.",
+    "og_description": "Server, Campusnetze, Active Directory, Firewalls und Backups an der Istanbul Ticaret University, dazu praxisnahe Anleitungen zu dem, was ich aufbaue.",
+    "og_image_alt": "Ein Terminalfenster: whoami, Mahammad Aarif Ansari, System- und Netzwerkadministration."
+  },
+  "og": {
+    "role": "System- und Netzwerkadministration",
+    "line1": "Server · Campusnetze · Active Directory",
+    "line2": "Firewalls · Backups · lokale KI"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "home_aria": "Mahammad Aarif Ansari, Startseite",
+    "nav_aria": "Abschnitte",
+    "menu": "menü",
+    "lang_label": "Sprache",
+    "theme_dark": "dunkel",
+    "theme_light": "hell",
+    "theme_system": "system",
+    "theme_aria": "Farbschema: {cur}. Wechseln zu: {next}.",
+    "to_top": "Nach oben"
+  },
+  "nav": {
+    "experience": "erfahrung",
+    "skills": "kenntnisse",
+    "guides": "anleitungen",
+    "infra": "infra",
+    "projects": "projekte",
+    "contact": "kontakt"
+  },
+  "hero": {
+    "role": "System- und Netzwerkadministration",
+    "location": "Istanbul, Türkei",
+    "lede": "An der Istanbul Ticaret University betreue ich Server, das Campusnetz und die Benutzerzugänge: Router, Switches und Firewalls, Windows Server und Active Directory, Backups und Wiederherstellung. Außerdem betreibe ich die KI-Assistenten der Universität auf ihren eigenen Servern und schreibe praxisnahe Anleitungen zu dem, was ich aufbaue.",
+    "btn_exp": "Erfahrung"
+  },
+  "status": {
+    "aria": "Aktuelle Rolle",
+    "service_label": "Dienst",
+    "service_desc": "System- und Netzwerkadministration",
+    "loaded": "Istanbul Ticaret University, IT-Abteilung",
+    "active_since": "seit Jan. 2022",
+    "role": "AI Engineer &amp; System Administrator, seit Nov. 2025",
+    "tasks": "Server · Campusnetz · AD und Konten · Firewalls · Backups · lokale KI",
+    "docs_after": ", ein kostenloser Active-Directory-Kurs"
+  },
+  "m": {
+    "jan": "Jan.",
+    "jun": "Juni",
+    "jul": "Juli",
+    "sep": "Sept.",
+    "nov": "Nov."
+  },
+  "exp": {
+    "h": "Berufserfahrung",
+    "now": "heute",
+    "j1": {
+      "title": "AI Engineer &amp; System Administrator",
+      "org": "Istanbul Ticaret University, IT-Abteilung · Istanbul",
+      "b1": "Betrieb der Server, des Campusnetzes und der IT-Systeme der Universität an allen Standorten: Router, Switches, Firewalls, LAN und WLAN.",
+      "b2": "Verwaltung von Benutzerkonten, Berechtigungen und Zugriffsrichtlinien; Fernsupport für die Rechner der Mitarbeitenden per RDP und Remote-Support-Tools.",
+      "b3": "Sicherer und verfügbarer Betrieb: Firewall-Regeln, Zugriffskontrolle, Bandbreitenmanagement, Updates, Backups, Datenwiederherstellung und Notfallplanung.",
+      "b4": "Betreuung der Computerlabore und universitätsweiter Plattformen wie ERP und LMS; Schulungen für Lehrende und Mitarbeitende.",
+      "b5": "Betrieb der KI-Dienste der Universität auf eigenen Servern, ohne Cloud-KI-APIs: ein RAG-Wissensassistent und TicaretGPT, ein privater Assistent für Mitarbeitende.",
+      "b6": "Python-Automatisierung für Datenverarbeitung, Web-Scraping und Dokumentenextraktion."
+    },
+    "j2": {
+      "title": "IT Assistant",
+      "org": "Istanbul Ticaret University · neben dem Bachelorstudium",
+      "b1": "Planung und Aufbau von LAN und WLAN für einen neuen Campus: Router, Switches, Firewalls und Campus-Netzwerkdienste.",
+      "b2": "Einrichtung eines voll ausgestatteten Computerlabors in einem sicheren Netz für Internetzugang und lokale Freigaben.",
+      "b3": "Verwaltung von Benutzerkonten, Berechtigungen und Zugriffsrichtlinien; Fernsupport per RDP.",
+      "b4": "Hardware- und Software-Upgrades, Fehlerbehebung, Backups, Datenwiederherstellung und Notfallplanung.",
+      "b5": "Mitarbeit an der universitätsweiten Einführung von ERP und LMS sowie Anwenderschulungen."
+    },
+    "j3": {
+      "title": "IT Officer",
+      "org": "Helf Informatics · Kathmandu, Nepal",
+      "b1": "Einführung und Betreuung von Krankenhaussoftware in mehreren Gesundheitseinrichtungen.",
+      "b2": "Technischer Support vor Ort und Schulung des medizinischen Personals."
+    },
+    "j4": {
+      "title": "Junior Web Developer",
+      "org": "Brownfield Technologies · Birgunj, Nepal",
+      "b1": "Entwicklung responsiver Websites mit HTML, CSS, JavaScript und PHP, einschließlich Backend und Datenbank."
+    }
+  },
+  "skills": {
+    "h": "Kenntnisse",
+    "network": "netzwerk",
+    "systems": "systeme",
+    "security": "sicherheit",
+    "operations": "betrieb",
+    "also": "; außerdem",
+    "automation": "automatisierung",
+    "local_ai": "lokale KI",
+    "web": "web",
+    "network_items": "<li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>VLANs</li><li>VPN</li><li>Aufbau von LAN und WLAN</li><li>Netzwerk-Monitoring</li>",
+    "systems_items": "<li>Windows Server</li><li>Active Directory</li><li>Microsoft 365</li><li>Linux (Ubuntu, Kali)</li><li>macOS</li><li>ERP- und LMS-Plattformen</li>",
+    "security_items": "<li>Firewall-Regeln</li><li>Zugriffskontrolle</li><li>Endpoint-Security</li><li>Viren- und Spamschutz</li><li>Schwachstellenanalyse</li>",
+    "operations_items": "<li>Backup und Notfallwiederherstellung</li><li>Benutzerkonten und Berechtigungen</li><li>Helpdesk</li><li>Fernsupport: RDP, TeamViewer, AnyDesk, RustDesk</li>",
+    "automation_items": "<li>Python</li><li>Bash</li><li>Docker</li><li>Git und GitHub Actions</li>"
+  },
+  "guides": {
+    "h": "Anleitungen",
+    "bar": "10 Stufen · 6 Sprachen",
+    "intro": "Ein kostenloser Praxiskurs: Active Directory von Grund auf in einem Hyper-V-Labor auf dem eigenen PC aufbauen, absichern und dann mit Entra Connect an Microsoft 365 anbinden. Jede Stufe enthält die Befehle, die erwartete Ausgabe, Hilfe bei Fehlern und ein kurzes Quiz.",
+    "s1": "<b>Grundlagen:</b> IP, DNS, DHCP, Ports, Windows Server und PowerShell",
+    "s2": "<b>Labor aufbauen:</b> Hyper-V, NAT-Netz, die VMs",
+    "s3": "<b>Erster Domänencontroller:</b> Gesamtstruktur, Integritätsprüfung, DNS, Zeitsynchronisation",
+    "s4": "<b>Redundanz:</b> DHCP, zweiter DC, Replikation, Standorte",
+    "s5": "<b>Verzeichnisobjekte:</b> OUs, Gruppen (AGDLP), Benutzer, Delegierung",
+    "s6": "<b>Clients und Gruppenrichtlinien:</b> Domänenbeitritt, GPOs, Fehlerbehebung",
+    "s7": "<b>Lokale Administratoren:</b> UAC und Windows LAPS",
+    "s8": "<b>Absichern, sichern, betreiben:</b> Admin-Tiering, Überwachung, Härtung",
+    "s9": "<b>Microsoft 365 hybrid:</b> Entra Connect Sync, Lizenzierung, Mail-DNS",
+    "s10": "<b>Wie es weitergeht:</b> MFA, bedingter Zugriff, Hybrid Join, Intune",
+    "avail": "Verfügbar auf",
+    "open": "Kurs öffnen",
+    "source": "Quellcode auf GitHub"
+  },
+  "infra": {
+    "h": "Infrastruktur"
+  },
+  "tgpt": {
+    "tag": "in Arbeit",
+    "meta": "2026 · Istanbul Ticaret University",
+    "p": "Ein privater Assistent im Stil von ChatGPT für die Mitarbeitenden der Universität. Er läuft auf Servern der Universität und ist nur aus dem internen Netz erreichbar, sodass nichts an eine externe KI-API geht.",
+    "b1": "vLLM stellt ein lokal betriebenes Modell bereit, LibreChat dient als Chat-Oberfläche hinter nginx.",
+    "b2": "Die Anmeldung läuft über einen Login-Dienst, den ich in Flask geschrieben habe: Active Directory über LDAPS plus ein Einmalcode per SMS, per OIDC an LibreChat übergeben. Andere interne Tools können dieselbe Anmeldung nutzen.",
+    "b3": "API-Schlüssel mit Nutzungsprotokoll und Ratenbegrenzung pro Schlüssel.",
+    "diagram_aria": "Diagramm: Mitarbeitende erreichen nginx, das LibreChat bereitstellt, das vLLM nutzt. LibreChat meldet Personen per OIDC über einen Flask-Login-Dienst an, der Active Directory über LDAPS prüft und einen SMS-Code sendet.",
+    "caption": "Anmelde- und Anfrageweg"
+  },
+  "rag": {
+    "title": "KI-Wissensassistent der Universität",
+    "meta": "seit 2025 · Istanbul Ticaret University",
+    "p": "Ein RAG-Chatbot, der Fragen zu Zulassung und Ordnungen ausschließlich anhand geprüfter Dokumente der Universität beantwortet. Alles läuft auf Hardware der Universität: Keine Daten verlassen das Haus, und es fallen keine Kosten pro Frage an."
+  },
+  "lab": {
+    "label": "Homelab",
+    "title": "Google-TV-Aufräumaktion",
+    "p": "Einen Google-TV-14-Fernseher per WLAN-ADB ohne Root aus der Ferne verwaltet: 11 Werbe- und Tracking-Pakete deaktiviert, jedes mit dokumentiertem Grund, nach einem vollständigen Backup und mit Rückgängig-Skripten für jede Änderung. Danach einen AirPlay-Empfänger und Jellyfin eingerichtet. Meine Notizen zu diesem TV-Modell wurden <a href='https://github.com/Gathin23/cleanyourtv/pull/3910'>in das Open-Source-Projekt cleanyourtv übernommen</a>."
+  },
+  "proj": {
+    "h": "Nebenprojekte",
+    "legend_public": "Quellcode öffentlich",
+    "legend_private": "privater oder Kundencode",
+    "vecta": {
+      "tag": "in Entwicklung",
+      "p": "Flotten- und Fahrerverwaltung für Taxi- und Krankentransportunternehmen: Disposition, Schichten, Rechnungen und Fahrer-Compliance in einer Web-App. White-Label und mandantenfähig, mit einer eigenen PostgreSQL-Datenbank pro Unternehmen, rollenbasiertem Zugriff, Deutsch und Englisch und über 135 automatisierten API-Tests."
+    },
+    "schwaben": {
+      "tag": "Vorschau",
+      "p": "Zweisprachige Website (Deutsch und Englisch) für ein Taxiunternehmen in Bayern. Der Produktions-Build bricht ab, solange gesetzlich vorgeschriebene Firmenangaben fehlen, und die Seite wird mit strenger Content Security Policy und Sicherheits-Headern ausgeliefert."
+    },
+    "rehn": {
+      "p": "Mehrseitige Präsentationswebsite für einen Hersteller von Luxusmöbeln, mit Kollektionsgalerien, Produktsuche und Kontaktformular. SSL und das Deployment auf Shared Hosting habe ich ebenfalls übernommen."
+    },
+    "ms": {
+      "title": "Benutzer- und Rollen-Microservices",
+      "p": "Zwei .NET-8-Dienste für Benutzer und Rollen, die über HttpClient miteinander sprechen, mit EF Core und Response-Caching."
+    },
+    "aes": {
+      "title": "AES-128 Schritt für Schritt",
+      "p": "AES-128 in Python, das nach jeder Runde den Zustand ausgibt: Schlüsselexpansion, SubBytes, ShiftRows, MixColumns. Gedacht, um Kryptografie-Hausaufgaben von Hand nachzuprüfen."
+    },
+    "cyto": {
+      "title": "CytoDeep-Koloniezähler",
+      "p": "Zählt Bakterienkolonien auf einer Laborplatte selbstständig: Ein Arduino öffnet den Deckel, eine Kamera nimmt die Platte auf, ein Roboflow-Modell zählt die Kolonien und die App berechnet KBE/mL. Eine Mehrbenutzer-Desktop-App speichert die Ergebnisse in SQLite und erstellt Berichte."
+    },
+    "fiber": {
+      "title": "Faser-Mess- und Schneidemaschine",
+      "p": "Arduino-System, das Fasern mit einem Drehgeber misst und auf Länge schneidet, mit LCD-Anzeige und Warnsummer."
+    },
+    "news": {
+      "title": "Android-Nachrichten-App",
+      "p": "Nachrichten-App in Java auf Basis von NewsAPI.org und Retrofit, mit Kategorien und Artikelansicht."
+    }
+  },
+  "edu": {
+    "h": "Ausbildung und Sprachen",
+    "msc": "<b>Master, Technische Informatik</b> (Computer Engineering, mit Masterarbeit)",
+    "msc_meta": "Istanbul Ticaret University · 2025 – heute",
+    "bsc": "<b>Bachelor, Technische Informatik</b> (Computer Engineering)",
+    "bsc_meta": "Istanbul Ticaret University · 2021 – 2025",
+    "voc": "<b>Elektrotechnik und Elektronik</b>, dreijähriges berufsbildendes Programm",
+    "voc_meta": "Malik Sandal Polytechnic, Indien · 2011 – 2014",
+    "l_native_names": "Nepali, Hindi, Bhojpuri",
+    "l_native": "Muttersprachen",
+    "l_en": "Englisch",
+    "l_tr": "Türkisch",
+    "l_ur": "Urdu",
+    "l_de": "Deutsch",
+    "l_de_level": "A1, lerne ich"
+  },
+  "contact": {
+    "h": "Kontakt",
+    "p": "Am schnellsten erreichen Sie mich über eine Nachricht auf LinkedIn. Einen Fehler in einer meiner Anleitungen gefunden? Eröffnen Sie ein Issue im jeweiligen GitHub-Repository.",
+    "btn": "Nachricht auf LinkedIn"
+  },
+  "foot": {
+    "privacy": "Datenschutz",
+    "source": "Quellcode der Website",
+    "note": "Keine Cookies, kein Tracking. Statisches HTML auf GitHub Pages.",
+    "home": "Startseite"
+  },
+  "priv": {
+    "title": "Datenschutz · Mahammad Aarif Ansari",
+    "description": "Was diese private Website erhebt: keine Cookies, keine Analyse, keine Formulare. Gehostet auf GitHub Pages, das IP-Adressen aus Sicherheitsgründen protokollieren kann.",
+    "og_description": "Diese Website setzt keine Cookies, nutzt keine Analyse-Tools und hat keine Formulare.",
+    "h1": "Datenschutz",
+    "updated": "Zuletzt aktualisiert:",
+    "date": "4. Dezember 2026",
+    "intro": "Dies ist die private Website von Mahammad Aarif Ansari. Es ist eine statische Website ohne Konten, Formulare, Kommentare oder Zahlungen.",
+    "h_not": "Was diese Website nicht tut",
+    "not1": "Sie setzt keine Cookies.",
+    "not2": "Sie verwendet keine Analyse-, Werbe- oder Tracking-Skripte.",
+    "not3": "Sie lädt nichts von anderen Servern: Schriften, Stile und Skripte kommen alle von dieser Website.",
+    "h_storage": "Was in Ihrem Browser gespeichert wird",
+    "storage": "Wenn Sie das Farbschema ändern, wird Ihre Wahl (dunkel, hell oder system) im lokalen Speicher Ihres Browsers unter dem Schlüssel <code>theme</code> abgelegt. Sie verlässt Ihr Gerät nie. Wenn Sie die Websitedaten löschen, wird sie entfernt.",
+    "h_hosting": "Hosting",
+    "hosting": "Die Website wird auf GitHub Pages gehostet. Bei Ihrem Besuch erhält GitHub wie jeder Webserver Ihre IP-Adresse und Angaben zur Anfrage und kann diese zur Sicherheit und für den Betrieb des Dienstes protokollieren. Verantwortlich für diese Daten ist GitHub. Siehe den <a href='https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection'>Hinweis zur Datenerhebung bei GitHub Pages</a> und die <a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>Datenschutzerklärung von GitHub</a> (beide auf Englisch).",
+    "h_links": "Links zu anderen Websites",
+    "links": "Links zu LinkedIn, GitHub und meinen anderen Projekten führen zu Websites mit eigenen Datenschutzerklärungen.",
+    "h_contact": "Kontakt",
+    "contact": "Fragen zu dieser Seite: Schreiben Sie mir auf <a href='https://www.linkedin.com/in/mahammadaarif/'>LinkedIn</a>."
+  },
+  "nf": {
+    "title": "Seite nicht gefunden · Mahammad Aarif Ansari",
+    "description": "Diese Seite gibt es nicht. Zurück zur Startseite von Mahammad Aarif Ansari, System- und Netzwerkadministration, oder zum Kurs AD Hybrid Lab.",
+    "h1": "Seite nicht gefunden",
+    "p": "Unter dieser Adresse gibt es nichts. Vielleicht wurde die Seite verschoben, oder der Link enthält einen Tippfehler.",
+    "home_label": "Startseite",
+    "course_label": "Kurs AD Hybrid Lab"
+  }
+}

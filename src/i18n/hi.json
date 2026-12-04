@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "name": "हिन्दी",
+    "og_locale": "hi_IN",
+    "course_path": "",
+    "title": "Mahammad Aarif Ansari · System और Network Administrator",
+    "description": "Mahammad Aarif Ansari, इस्तांबुल में System और Network Administrator: servers, campus networks, Active Directory, firewalls, backups और practical IT guides।",
+    "og_description": "Istanbul Ticaret University में servers, campus networks, Active Directory, firewalls और backups, साथ ही अपने set up किए systems पर practical guides।",
+    "og_image_alt": "एक terminal window: whoami, Mahammad Aarif Ansari, System और Network Administrator।"
+  },
+  "og": {
+    "role": "System और Network Administrator",
+    "line1": "servers · campus networks · Active Directory",
+    "line2": "firewalls · backups · self-hosted AI"
+  },
+  "ui": {
+    "skip": "सीधे content पर जाएँ",
+    "home_aria": "Mahammad Aarif Ansari, home",
+    "nav_aria": "अनुभाग",
+    "menu": "menu",
+    "lang_label": "भाषा",
+    "theme_dark": "dark",
+    "theme_light": "light",
+    "theme_system": "system",
+    "theme_aria": "Color theme: {cur}। {next} पर बदलें।",
+    "to_top": "ऊपर जाएँ"
+  },
+  "nav": {
+    "experience": "अनुभव",
+    "skills": "कौशल",
+    "guides": "गाइड",
+    "infra": "infra",
+    "projects": "प्रोजेक्ट",
+    "contact": "संपर्क"
+  },
+  "hero": {
+    "role": "System और Network Administrator",
+    "location": "इस्तांबुल, तुर्किये",
+    "lede": "Istanbul Ticaret University में servers, campus network और user access की ज़िम्मेदारी मेरी है: routers, switches और firewalls, Windows Server और Active Directory, backup और recovery। यूनिवर्सिटी के AI assistants उसी के अपने servers पर चलाना भी मेरे काम में शामिल है, और अपने set up किए systems पर practical guides लिखना भी।",
+    "btn_exp": "अनुभव"
+  },
+  "status": {
+    "aria": "मौजूदा भूमिका",
+    "service_label": "सेवा",
+    "service_desc": "system और network administration",
+    "loaded": "Istanbul Ticaret University, IT विभाग",
+    "active_since": "जनवरी 2022 से",
+    "role": "AI Engineer &amp; System Administrator, नवंबर 2025 से",
+    "tasks": "servers · campus network · AD &amp; accounts · firewalls · backups · local AI",
+    "docs_after": ", Active Directory का मुफ़्त course"
+  },
+  "m": {
+    "jan": "जनवरी",
+    "jun": "जून",
+    "jul": "जुलाई",
+    "sep": "सितंबर",
+    "nov": "नवंबर"
+  },
+  "exp": {
+    "h": "अनुभव",
+    "now": "अब तक",
+    "j1": {
+      "title": "AI Engineer &amp; System Administrator",
+      "org": "Istanbul Ticaret University, IT विभाग · इस्तांबुल",
+      "b1": "सभी campuses में यूनिवर्सिटी के servers, campus network और IT systems का संचालन: routers, switches, firewalls, wired और wireless networks।",
+      "b2": "User accounts, permissions और access policies का management; RDP और remote support tools से staff के endpoints को remote support।",
+      "b3": "Systems को secure और available रखना: firewall rules, access control, bandwidth management, updates, backups, data recovery और disaster recovery planning।",
+      "b4": "Computer labs और ERP, LMS जैसे university-wide platforms का maintenance; faculty और staff को training।",
+      "b5": "Cloud AI APIs के बिना, यूनिवर्सिटी की AI services उसी के servers पर: एक RAG knowledge assistant और staff के लिए private assistant TicaretGPT।",
+      "b6": "Data processing, web scraping और document extraction के लिए Python automation।"
+    },
+    "j2": {
+      "title": "IT Assistant",
+      "org": "Istanbul Ticaret University · बैचलर की पढ़ाई के साथ",
+      "b1": "एक नए campus के wired और wireless network का design और deployment: routers, switches, firewalls और campus network services।",
+      "b2": "Internet access और local resource sharing के लिए secure network वाली, पूरी तरह सुसज्जित computer lab का setup।",
+      "b3": "User accounts, permissions और access policies का management; RDP से remote support।",
+      "b4": "Hardware और software upgrades, troubleshooting, backups, data recovery और disaster recovery planning।",
+      "b5": "University-wide ERP और LMS के deployment में सहयोग और users को training।"
+    },
+    "j3": {
+      "title": "IT Officer",
+      "org": "Helf Informatics · काठमांडू, नेपाल",
+      "b1": "कई स्वास्थ्य संस्थानों में hospital software systems का deployment और maintenance।",
+      "b2": "On-site technical support और medical staff को software की training।"
+    },
+    "j4": {
+      "title": "Junior Web Developer",
+      "org": "Brownfield Technologies · बीरगंज, नेपाल",
+      "b1": "HTML, CSS, JavaScript और PHP से responsive websites, backend और database के काम सहित।"
+    }
+  },
+  "skills": {
+    "h": "कौशल",
+    "network": "network",
+    "systems": "systems",
+    "security": "security",
+    "operations": "operations",
+    "also": "; साथ ही",
+    "automation": "automation",
+    "local_ai": "local AI",
+    "web": "web",
+    "network_items": "<li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>VLANs</li><li>VPN</li><li>wired &amp; wireless deployment</li><li>network monitoring</li>",
+    "systems_items": "<li>Windows Server</li><li>Active Directory</li><li>Microsoft 365</li><li>Linux (Ubuntu, Kali)</li><li>macOS</li><li>ERP &amp; LMS platforms</li>",
+    "security_items": "<li>firewall rules</li><li>access control</li><li>endpoint security</li><li>anti-virus &amp; spam protection</li><li>vulnerability assessment</li>",
+    "operations_items": "<li>backup &amp; disaster recovery</li><li>user accounts &amp; permissions</li><li>helpdesk</li><li>remote support: RDP, TeamViewer, AnyDesk, RustDesk</li>",
+    "automation_items": "<li>Python</li><li>Bash</li><li>Docker</li><li>Git &amp; GitHub Actions</li>"
+  },
+  "guides": {
+    "h": "गाइड",
+    "bar": "10 stages · 6 भाषाएँ",
+    "intro": "एक मुफ़्त, hands-on course: अपने ही PC पर Hyper-V lab में शुरू से on-premises Active Directory बनाइए, उसे secure कीजिए, फिर Entra Connect से Microsoft 365 से जोड़िए। हर stage में चलाने वाले commands, expected output, troubleshooting और एक छोटा quiz है।",
+    "s1": "<b>Foundations:</b> IP, DNS, DHCP, ports, Windows Server and PowerShell basics",
+    "s2": "<b>Build the lab:</b> Hyper-V, NAT network, the VMs",
+    "s3": "<b>First domain controller:</b> forest, health checks, DNS, time sync",
+    "s4": "<b>Redundancy:</b> DHCP, a second DC, replication, sites",
+    "s5": "<b>Directory objects:</b> OUs, groups (AGDLP), users, delegation",
+    "s6": "<b>Clients and Group Policy:</b> domain join, GPOs, troubleshooting",
+    "s7": "<b>Local admin:</b> UAC and Windows LAPS",
+    "s8": "<b>Secure, back up, operate:</b> admin tiering, auditing, hardening",
+    "s9": "<b>Microsoft 365 hybrid:</b> Entra Connect Sync, licensing, mail DNS",
+    "s10": "<b>What comes next:</b> MFA, Conditional Access, hybrid join, Intune",
+    "avail": "उपलब्ध भाषाएँ:",
+    "open": "Course खोलें",
+    "source": "GitHub पर source code"
+  },
+  "infra": {
+    "h": "Infrastructure का काम"
+  },
+  "tgpt": {
+    "tag": "काम जारी",
+    "meta": "2026 · Istanbul Ticaret University",
+    "p": "यूनिवर्सिटी staff के लिए ChatGPT जैसा private assistant। यह यूनिवर्सिटी के servers पर चलता है और सिर्फ़ internal network से खुलता है, इसलिए कोई data किसी बाहरी AI API पर नहीं जाता।",
+    "b1": "vLLM एक locally hosted model serve करता है, और nginx के पीछे LibreChat chat interface है।",
+    "b2": "Staff का sign-in Flask में लिखी मेरी login service से होता है: LDAPS पर Active Directory और one-time SMS code, जो OIDC से LibreChat को दिया जाता है। दूसरे internal tools भी यही sign-in इस्तेमाल कर सकते हैं।",
+    "b3": "Per-key usage logs और rate limits वाली API keys।",
+    "diagram_aria": "Diagram: staff nginx तक पहुँचता है, nginx LibreChat serve करता है, LibreChat vLLM इस्तेमाल करता है। LibreChat OIDC से एक Flask login service के ज़रिए sign in कराता है, जो LDAPS पर Active Directory check करती है और SMS code भेजती है।",
+    "caption": "Sign-in और request path"
+  },
+  "rag": {
+    "title": "University AI Knowledge Assistant",
+    "meta": "2025 से · Istanbul Ticaret University",
+    "p": "Admissions और नियमों से जुड़े सवालों के जवाब सिर्फ़ verified university documents से देने वाला RAG chatbot। सब कुछ यूनिवर्सिटी के hardware पर चलता है: data बाहर नहीं जाता, और किसी सवाल का कोई खर्च नहीं।"
+  },
+  "lab": {
+    "label": "home lab",
+    "title": "Google TV clean-up",
+    "p": "Google TV 14 set का Wi-Fi ADB से, बिना root, remote management: ads और tracking के 11 packages disable, हर एक का कारण documented, पहले full backup, और हर change के लिए undo script। फिर AirPlay receiver और Jellyfin जोड़े गए। इस TV model पर मेरे notes <a href='https://github.com/Gathin23/cleanyourtv/pull/3910'>open-source project cleanyourtv में merge हुए</a>।"
+  },
+  "proj": {
+    "h": "साइड प्रोजेक्ट",
+    "legend_public": "source code public",
+    "legend_private": "private या client का code",
+    "vecta": {
+      "tag": "development में",
+      "p": "Taxi और मरीज़ परिवहन कंपनियों के लिए fleet और driver management: dispatch, shifts, invoicing और driver compliance एक ही web app में। White-label और multi-tenant, हर कंपनी के लिए अलग PostgreSQL database, role-based access, English और German, और 135+ automated API tests।"
+    },
+    "schwaben": {
+      "tag": "preview",
+      "p": "बवेरिया की एक taxi कंपनी के लिए German और English website। कानूनी रूप से ज़रूरी company details न होने तक production build नहीं चलता, और site strict Content Security Policy और security headers के साथ publish होती है।"
+    },
+    "rehn": {
+      "p": "एक luxury furniture निर्माता के लिए collection galleries, product search और contact form वाली multi-page showcase website। SSL setup और shared hosting पर deployment भी इसमें शामिल था।"
+    },
+    "ms": {
+      "title": "User and role microservices",
+      "p": "Users और roles के लिए दो .NET 8 services, जो HttpClient से आपस में बात करती हैं, EF Core और response caching के साथ।"
+    },
+    "aes": {
+      "title": "AES-128, step by step",
+      "p": "हर round के बाद state दिखाने वाला, Python में लिखा AES-128: key expansion, SubBytes, ShiftRows, MixColumns। Cryptography homework को हाथ से जाँचने के लिए बनाया गया।"
+    },
+    "cyto": {
+      "title": "CytoDeep colony counter",
+      "p": "Lab plate पर bacteria की colonies अपने-आप गिनता है: Arduino ढक्कन खोलता है, camera plate की तस्वीर लेता है, Roboflow model colonies गिनता है और app CFU/mL निकालता है। Multi-user desktop app नतीजे SQLite में रखता है और reports बनाता है।"
+    },
+    "fiber": {
+      "title": "Fiber मापने और काटने की मशीन",
+      "p": "Rotary encoder से fiber मापकर तय लंबाई में काटने वाला Arduino system, LCD और buzzer alerts के साथ।"
+    },
+    "news": {
+      "title": "Android news app",
+      "p": "NewsAPI.org और Retrofit पर बना Java news app, categories और article view के साथ।"
+    }
+  },
+  "edu": {
+    "h": "शिक्षा और भाषाएँ",
+    "msc": "<b>MSc, Computer Engineering</b> (thesis सहित)",
+    "msc_meta": "Istanbul Ticaret University · 2025 – अब तक",
+    "bsc": "<b>BSc, Computer Engineering</b>",
+    "bsc_meta": "Istanbul Ticaret University · 2021 – 2025",
+    "voc": "<b>Electrical &amp; Electronics</b>, 3 साल का vocational programme",
+    "voc_meta": "Malik Sandal Polytechnic, भारत · 2011 – 2014",
+    "l_native_names": "नेपाली, हिन्दी, भोजपुरी",
+    "l_native": "मातृभाषा",
+    "l_en": "अंग्रेज़ी",
+    "l_tr": "तुर्की",
+    "l_ur": "उर्दू",
+    "l_de": "जर्मन",
+    "l_de_level": "A1, सीखना जारी"
+  },
+  "contact": {
+    "h": "संपर्क",
+    "p": "मुझसे संपर्क का सबसे तेज़ तरीका LinkedIn पर message है। मेरी किसी guide में गलती मिली? उसकी GitHub repository में issue खोलिए।",
+    "btn": "LinkedIn पर message भेजें"
+  },
+  "foot": {
+    "privacy": "प्राइवेसी",
+    "source": "Site का source code",
+    "note": "कोई cookies नहीं, कोई tracking नहीं। GitHub Pages पर static HTML।",
+    "home": "होम"
+  },
+  "priv": {
+    "title": "प्राइवेसी · Mahammad Aarif Ansari",
+    "description": "यह निजी site क्या इकट्ठा करती है: कोई cookies नहीं, कोई analytics नहीं, कोई forms नहीं। Site GitHub Pages पर है, जो security के लिए IP addresses log कर सकता है।",
+    "og_description": "यह site कोई cookies नहीं रखती, analytics नहीं चलाती और इसमें कोई form नहीं है।",
+    "h1": "प्राइवेसी",
+    "updated": "आख़िरी अपडेट:",
+    "date": "4 दिसंबर 2026",
+    "intro": "यह Mahammad Aarif Ansari की निजी website है। यह एक static site है, जिसमें कोई accounts, forms, comments या payments नहीं हैं।",
+    "h_not": "यह site क्या नहीं करती",
+    "not1": "कोई cookies नहीं रखती।",
+    "not2": "कोई analytics, ads या tracking scripts नहीं चलाती।",
+    "not3": "दूसरे servers से कुछ load नहीं करती: fonts, styles और scripts सब इसी site से आते हैं।",
+    "h_storage": "आपके browser में क्या save होता है",
+    "storage": "अगर आप color theme बदलते हैं, तो आपकी पसंद (dark, light या system) browser के local storage में <code>theme</code> key से save होती है। यह आपके device से कभी बाहर नहीं जाती। Site data मिटाने पर यह भी मिट जाती है।",
+    "h_hosting": "Hosting",
+    "hosting": "यह site GitHub Pages पर host है। आपके आने पर, किसी भी web server की तरह, GitHub को आपका IP address और request की जानकारी मिलती है, और वह security व service चलाने के लिए logs रख सकता है। उस data का ज़िम्मेदार GitHub है। ज़्यादा जानकारी के लिए <a href='https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection'>GitHub Pages data collection note</a> और <a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>GitHub General Privacy Statement</a> (अंग्रेज़ी में) देखें।",
+    "h_links": "दूसरी sites के links",
+    "links": "LinkedIn, GitHub और मेरे दूसरे projects के links आपको ऐसी sites पर ले जाते हैं जिनकी अपनी privacy policies हैं।",
+    "h_contact": "संपर्क",
+    "contact": "इस page के बारे में सवाल हों तो मुझे <a href='https://www.linkedin.com/in/mahammadaarif/'>LinkedIn</a> पर message भेजें।"
+  },
+  "nf": {
+    "title": "Page नहीं मिला · Mahammad Aarif Ansari",
+    "description": "यह page मौजूद नहीं है। System और Network Administrator Mahammad Aarif Ansari के home page पर लौटें, या AD Hybrid Lab course खोलें।",
+    "h1": "Page नहीं मिला",
+    "p": "इस address पर कुछ नहीं है। हो सकता है page हट गया हो, या link में typing की गलती हो।",
+    "home_label": "Home page",
+    "course_label": "AD Hybrid Lab course"
+  }
+}

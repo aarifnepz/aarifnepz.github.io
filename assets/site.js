@@ -1,4 +1,4 @@
-// aarifnepz.github.io: theme toggle, mobile menu, header state, back-to-top, 404 path
+// aarifnepz.github.io: 404 language, theme toggle, menus, header state, back-to-top
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -7,9 +7,38 @@
     try { localStorage.setItem(key, value); } catch (e) { /* private mode or blocked storage */ }
   }
 
+  var themeBtn = document.querySelector(".theme-btn");
+
+  /* ---------- 404: one page for every language, chosen by the URL prefix ---------- */
+  var nfData = document.getElementById("nf-i18n");
+  if (nfData) {
+    try {
+      var all = JSON.parse(nfData.textContent);
+      var seg = location.pathname.split("/")[1];
+      var t = Object.prototype.hasOwnProperty.call(all, seg) ? all[seg] : null;
+      if (t) {
+        root.lang = seg;
+        document.title = t.title;
+        Array.prototype.forEach.call(document.querySelectorAll("[data-nf]"), function (el) {
+          var v = t[el.getAttribute("data-nf")];
+          if (typeof v === "string") el.textContent = v;
+        });
+        Array.prototype.forEach.call(document.querySelectorAll("[data-nf-href]"), function (el) {
+          var v = t[el.getAttribute("data-nf-href")];
+          if (typeof v === "string") el.setAttribute("href", v);
+        });
+        if (themeBtn) {
+          themeBtn.setAttribute("data-dark", t.theme_dark);
+          themeBtn.setAttribute("data-light", t.theme_light);
+          themeBtn.setAttribute("data-system", t.theme_system);
+          themeBtn.setAttribute("data-aria", t.theme_aria);
+        }
+      }
+    } catch (e) { /* keep the English page */ }
+  }
+
   /* ---------- theme: dark -> light -> system ---------- */
   var ORDER = ["dark", "light", "system"];
-  var themeBtn = document.querySelector(".theme-btn");
   var metaTheme = document.querySelector('meta[name="theme-color"]');
 
   function effective(theme) {
@@ -21,8 +50,11 @@
     if (metaTheme) metaTheme.setAttribute("content", effective(theme) === "light" ? "#f3efe4" : "#0b0c0b");
     if (themeBtn) {
       var next = ORDER[(ORDER.indexOf(theme) + 1) % ORDER.length];
-      themeBtn.querySelector(".theme-label").textContent = theme;
-      themeBtn.setAttribute("aria-label", "Color theme: " + theme + ". Switch to " + next + ".");
+      // labels come from the page's language (data-dark, data-light, data-system, data-aria)
+      var label = function (name) { return themeBtn.getAttribute("data-" + name) || name; };
+      var aria = themeBtn.getAttribute("data-aria") || "Color theme: {cur}. Switch to {next}.";
+      themeBtn.querySelector(".theme-label").textContent = label(theme);
+      themeBtn.setAttribute("aria-label", aria.replace("{cur}", label(theme)).replace("{next}", label(next)));
     }
   }
   var current = ORDER.indexOf(root.dataset.theme) >= 0 ? root.dataset.theme : "dark";
@@ -40,11 +72,28 @@
     if (mq.addEventListener) mq.addEventListener("change", onScheme);
   }
 
+  /* ---------- language switcher (<details>) ---------- */
+  var langBox = document.querySelector("details.lang");
+  if (langBox) {
+    langBox.addEventListener("toggle", function () {
+      if (langBox.open && nav && nav.classList.contains("open")) setMenu(false, false);
+    });
+    document.addEventListener("click", function (e) {
+      if (langBox.open && !langBox.contains(e.target)) langBox.open = false;
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && langBox.open) {
+        langBox.open = false;
+        langBox.querySelector("summary").focus();
+      }
+    });
+  }
+
   /* ---------- mobile menu ---------- */
   var nav = document.querySelector(".nav");
   var menuBtn = nav && nav.querySelector(".menu-btn");
   var list = nav && nav.querySelector("ul");
-  var mobile = window.matchMedia("(max-width: 820px)");
+  var mobile = window.matchMedia("(max-width: 1040px)");
 
   function setMenu(open, returnFocus) {
     if (!nav) return;
@@ -52,6 +101,7 @@
     menuBtn.setAttribute("aria-expanded", String(open));
     root.classList.toggle("menu-open", open);
     if (open) {
+      if (langBox) langBox.open = false;
       var first = list.querySelector("a");
       if (first) first.focus();
     } else if (returnFocus) {

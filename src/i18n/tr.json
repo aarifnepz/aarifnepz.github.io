@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "name": "Türkçe",
+    "og_locale": "tr_TR",
+    "course_path": "tr/",
+    "title": "Mahammad Aarif Ansari · Sistem ve Ağ Yöneticisi",
+    "description": "Mahammad Aarif Ansari, İstanbul'da sistem ve ağ yöneticisi: sunucular, kampüs ağları, Active Directory, güvenlik duvarları, yedekleme ve BT rehberleri.",
+    "og_description": "İstanbul Ticaret Üniversitesi'nde sunucular, kampüs ağları, Active Directory, güvenlik duvarları ve yedekleme; kurduğum sistemler için uygulamalı rehberler.",
+    "og_image_alt": "Bir terminal penceresi: whoami, Mahammad Aarif Ansari, sistem ve ağ yöneticisi."
+  },
+  "og": {
+    "role": "Sistem ve ağ yöneticisi",
+    "line1": "sunucular · kampüs ağları · Active Directory",
+    "line2": "güvenlik duvarları · yedekleme · yerel yapay zekâ"
+  },
+  "ui": {
+    "skip": "İçeriğe geç",
+    "home_aria": "Mahammad Aarif Ansari, ana sayfa",
+    "nav_aria": "Bölümler",
+    "menu": "menü",
+    "lang_label": "Dil",
+    "theme_dark": "koyu",
+    "theme_light": "açık",
+    "theme_system": "sistem",
+    "theme_aria": "Renk teması: {cur}. Şuna geç: {next}.",
+    "to_top": "Başa dön"
+  },
+  "nav": {
+    "experience": "deneyim",
+    "skills": "beceriler",
+    "guides": "rehberler",
+    "infra": "altyapı",
+    "projects": "projeler",
+    "contact": "iletişim"
+  },
+  "hero": {
+    "role": "Sistem ve ağ yöneticisi",
+    "location": "İstanbul, Türkiye",
+    "lede": "İstanbul Ticaret Üniversitesi'nde sunucuları, kampüs ağını ve kullanıcı erişimini yönetiyorum: yönlendiriciler, anahtarlar ve güvenlik duvarları, Windows Server ve Active Directory, yedekleme ve kurtarma. Üniversitenin yapay zekâ asistanlarını da kendi sunucularında barındırıyorum ve kurduğum sistemler için uygulamalı rehberler yazıyorum.",
+    "btn_exp": "Deneyim"
+  },
+  "status": {
+    "aria": "Mevcut görev",
+    "service_label": "Servis",
+    "service_desc": "sistem ve ağ yönetimi",
+    "loaded": "İstanbul Ticaret Üniversitesi, Bilgi Teknolojileri Daire Başkanlığı",
+    "active_since": "Ocak 2022'den beri",
+    "role": "Yapay Zekâ Mühendisi ve Sistem Yöneticisi, Kasım 2025'ten beri",
+    "tasks": "sunucular · kampüs ağı · AD ve hesaplar · güvenlik duvarları · yedekleme · yerel yapay zekâ",
+    "docs_after": ", ücretsiz bir Active Directory kursu"
+  },
+  "m": {
+    "jan": "Oca",
+    "jun": "Haz",
+    "jul": "Tem",
+    "sep": "Eyl",
+    "nov": "Kas"
+  },
+  "exp": {
+    "h": "Deneyim",
+    "now": "günümüz",
+    "j1": {
+      "title": "Yapay Zekâ Mühendisi ve Sistem Yöneticisi",
+      "org": "İstanbul Ticaret Üniversitesi, Bilgi Teknolojileri Daire Başkanlığı · İstanbul",
+      "b1": "Üniversitenin sunucularını, kampüs ağını ve BT sistemlerini tüm kampüslerde yönetiyorum: yönlendiriciler, anahtarlar, güvenlik duvarları, kablolu ve kablosuz ağlar.",
+      "b2": "Kullanıcı hesaplarını, yetkileri ve erişim politikalarını yönetiyor, personelin bilgisayarlarına RDP ve uzaktan destek araçlarıyla destek veriyorum.",
+      "b3": "Sistemleri güvenli ve erişilebilir tutuyorum: güvenlik duvarı kuralları, erişim denetimi, bant genişliği yönetimi, güncellemeler, yedekleme, veri kurtarma ve felaket kurtarma planlaması.",
+      "b4": "Bilgisayar laboratuvarlarının ve ERP, LMS gibi üniversite genelindeki platformların bakımını yapıyor, akademik ve idari personele eğitim veriyorum.",
+      "b5": "Üniversitenin yapay zekâ servislerini bulut yapay zekâ API'leri kullanmadan kendi sunucularında barındırıyorum: bir RAG bilgi asistanı ve personele özel asistan TicaretGPT.",
+      "b6": "Veri işleme, web kazıma ve belgelerden bilgi çıkarma için Python otomasyonları yazıyorum."
+    },
+    "j2": {
+      "title": "BT Asistanı",
+      "org": "İstanbul Ticaret Üniversitesi · lisans eğitimimle birlikte",
+      "b1": "Yeni bir kampüsün kablolu ve kablosuz ağını tasarlayıp kurdum: yönlendiriciler, anahtarlar, güvenlik duvarları ve kampüs ağ servisleri.",
+      "b2": "İnternet erişimi ve yerel kaynak paylaşımı için güvenli bir ağa bağlı, tam donanımlı bir bilgisayar laboratuvarı kurdum.",
+      "b3": "Kullanıcı hesaplarını, yetkileri ve erişim politikalarını yönettim, bilgisayarlara RDP ile uzaktan destek verdim.",
+      "b4": "Donanım ve yazılım yükseltmeleri, arıza giderme, yedekleme, veri kurtarma ve felaket kurtarma planlaması yaptım.",
+      "b5": "Üniversite genelindeki ERP ve LMS sistemlerinin devreye alınmasına yardım ettim ve kullanıcılara eğitim verdim."
+    },
+    "j3": {
+      "title": "BT Sorumlusu",
+      "org": "Helf Informatics · Katmandu, Nepal",
+      "b1": "Birçok sağlık kuruluşunda hastane yazılım sistemlerini kurdum ve bakımını yaptım.",
+      "b2": "Yerinde teknik destek verdim ve sağlık personeline yazılımın kullanımını öğrettim."
+    },
+    "j4": {
+      "title": "Junior Web Geliştirici",
+      "org": "Brownfield Technologies · Birgunj, Nepal",
+      "b1": "HTML, CSS, JavaScript ve PHP ile, arka uç ve veritabanı işleri dahil, duyarlı web siteleri geliştirdim."
+    }
+  },
+  "skills": {
+    "h": "Beceriler",
+    "network": "ağ",
+    "systems": "sistemler",
+    "security": "güvenlik",
+    "operations": "operasyon",
+    "also": "; ayrıca",
+    "automation": "otomasyon",
+    "local_ai": "yerel YZ",
+    "web": "web",
+    "network_items": "<li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>VLAN</li><li>VPN</li><li>kablolu ve kablosuz ağ kurulumu</li><li>ağ izleme</li>",
+    "systems_items": "<li>Windows Server</li><li>Active Directory</li><li>Microsoft 365</li><li>Linux (Ubuntu, Kali)</li><li>macOS</li><li>ERP ve LMS platformları</li>",
+    "security_items": "<li>güvenlik duvarı kuralları</li><li>erişim denetimi</li><li>uç nokta güvenliği</li><li>antivirüs ve spam koruması</li><li>zafiyet değerlendirmesi</li>",
+    "operations_items": "<li>yedekleme ve felaket kurtarma</li><li>kullanıcı hesapları ve yetkiler</li><li>yardım masası</li><li>uzaktan destek: RDP, TeamViewer, AnyDesk, RustDesk</li>",
+    "automation_items": "<li>Python</li><li>Bash</li><li>Docker</li><li>Git ve GitHub Actions</li>"
+  },
+  "guides": {
+    "h": "Rehberler",
+    "bar": "10 aşama · 6 dil",
+    "intro": "Ücretsiz, uygulamalı bir kurs: kendi bilgisayarınızdaki bir Hyper-V laboratuvarında sıfırdan şirket içi Active Directory kurun, güvenliğini sağlayın, ardından Entra Connect ile Microsoft 365'e bağlayın. Her aşamada çalıştırılacak komutlar, beklenen çıktı, sorun giderme ve kısa bir test var.",
+    "s1": "<b>Temeller:</b> IP, DNS, DHCP, portlar, Windows Server ve PowerShell'e giriş",
+    "s2": "<b>Laboratuvarı kurun:</b> Hyper-V, NAT ağı, sanal makineler",
+    "s3": "<b>İlk etki alanı denetleyicisi:</b> orman, sağlık kontrolleri, DNS, saat eşitleme",
+    "s4": "<b>Yedeklilik:</b> DHCP, ikinci DC, çoğaltma, siteler",
+    "s5": "<b>Dizin nesneleri:</b> OU'lar, gruplar (AGDLP), kullanıcılar, yetki devri",
+    "s6": "<b>İstemciler ve Grup İlkesi:</b> etki alanına katılma, GPO'lar, sorun giderme",
+    "s7": "<b>Yerel yönetici:</b> UAC ve Windows LAPS",
+    "s8": "<b>Güvenlik, yedekleme, işletim:</b> yönetici katmanlama, denetim, sıkılaştırma",
+    "s9": "<b>Microsoft 365 hibrit:</b> Entra Connect Sync, lisanslama, posta DNS kayıtları",
+    "s10": "<b>Sırada ne var:</b> MFA, Koşullu Erişim, hibrit katılım, Intune",
+    "avail": "Diller:",
+    "open": "Kursu aç",
+    "source": "GitHub'da kaynak kodu"
+  },
+  "infra": {
+    "h": "Altyapı çalışmaları"
+  },
+  "tgpt": {
+    "tag": "devam ediyor",
+    "meta": "2026 · İstanbul Ticaret Üniversitesi",
+    "p": "Üniversite personeli için ChatGPT benzeri, kuruma özel bir asistan. Üniversitenin sunucularında çalışıyor ve yalnızca iç ağdan erişilebiliyor; hiçbir veri dışarıdaki bir yapay zekâ API'sine gitmiyor.",
+    "b1": "vLLM yerel olarak barındırılan bir modeli sunuyor; sohbet arayüzü olarak nginx arkasında LibreChat çalışıyor.",
+    "b2": "Personel, Flask ile yazdığım bir oturum açma servisiyle giriş yapıyor: LDAPS üzerinden Active Directory ve tek kullanımlık SMS kodu, ardından OIDC ile LibreChat'e aktarım. Diğer iç araçlar da aynı oturum açmayı kullanabiliyor.",
+    "b3": "Anahtar bazında kullanım kayıtları ve hız sınırları olan API anahtarları.",
+    "diagram_aria": "Diyagram: personel nginx'e bağlanır, nginx LibreChat'i sunar, LibreChat vLLM'i kullanır. LibreChat kullanıcıları OIDC ile, Active Directory'yi LDAPS üzerinden kontrol eden ve SMS kodu gönderen bir Flask oturum açma servisi üzerinden giriş yaptırır.",
+    "caption": "Oturum açma ve istek yolu"
+  },
+  "rag": {
+    "title": "Üniversite Yapay Zekâ Bilgi Asistanı",
+    "meta": "2025'ten beri · İstanbul Ticaret Üniversitesi",
+    "p": "Kabul ve yönetmelik sorularını yalnızca doğrulanmış üniversite belgelerine dayanarak yanıtlayan bir RAG sohbet botu. Her şey üniversitenin donanımında çalışıyor: veri dışarı çıkmıyor ve soru başına maliyet yok."
+  },
+  "lab": {
+    "label": "ev laboratuvarı",
+    "title": "Google TV temizliği",
+    "p": "Bir Google TV 14 cihazını root olmadan, Wi-Fi üzerinden ADB ile uzaktan yönettim: 11 reklam ve izleme paketini devre dışı bıraktım; önce tam yedek aldım, her birinin gerekçesini belgeledim ve her değişiklik için geri alma betiği yazdım. Ardından bir AirPlay alıcısı ve Jellyfin ekledim. Bu TV modeli için yazdığım notlar <a href='https://github.com/Gathin23/cleanyourtv/pull/3910'>açık kaynak cleanyourtv projesine eklendi</a>."
+  },
+  "proj": {
+    "h": "Yan projeler",
+    "legend_public": "kaynak kodu herkese açık",
+    "legend_private": "özel veya müşteri kodu",
+    "vecta": {
+      "tag": "geliştiriliyor",
+      "p": "Taksi ve hasta nakil şirketleri için filo ve sürücü yönetimi: sevk, vardiyalar, faturalama ve sürücü uyumluluğu tek bir web uygulamasında. Beyaz etiketli ve çok kiracılı; her şirket için ayrı PostgreSQL veritabanı, rol tabanlı erişim, İngilizce ve Almanca arayüz ve 135'ten fazla otomatik API testi."
+    },
+    "schwaben": {
+      "tag": "önizleme",
+      "p": "Bavyera'daki bir taksi şirketi için Almanca ve İngilizce web sitesi. Yasal olarak zorunlu şirket bilgileri eksikken üretim derlemesi çalışmıyor; site katı bir İçerik Güvenliği Politikası (CSP) ve güvenlik başlıklarıyla yayınlanıyor."
+    },
+    "rehn": {
+      "p": "Lüks bir mobilya üreticisi için koleksiyon galerileri, ürün arama ve iletişim formu içeren çok sayfalı bir tanıtım sitesi. SSL'i kurup siteyi paylaşımlı barındırmaya da ben yükledim."
+    },
+    "ms": {
+      "title": "Kullanıcı ve rol mikroservisleri",
+      "p": "Kullanıcılar ve roller için, birbiriyle HttpClient üzerinden konuşan iki .NET 8 servisi; EF Core ve yanıt önbellekleme ile."
+    },
+    "aes": {
+      "title": "Adım adım AES-128",
+      "p": "Her turdan sonra durumu yazdıran, Python ile yazılmış AES-128: anahtar genişletme, SubBytes, ShiftRows, MixColumns. Kriptografi ödevlerini elle kontrol etmek için yaptım."
+    },
+    "cyto": {
+      "title": "CytoDeep koloni sayacı",
+      "p": "Laboratuvar plağındaki bakteri kolonilerini kendi kendine sayıyor: Arduino kapağı açıyor, kamera plağı çekiyor, bir Roboflow modeli kolonileri sayıyor ve uygulama CFU/mL değerini hesaplıyor. Çok kullanıcılı bir masaüstü uygulaması sonuçları SQLite'ta tutuyor ve rapor üretiyor."
+    },
+    "fiber": {
+      "title": "Elyaf ölçme ve kesme makinesi",
+      "p": "Elyafı döner kodlayıcıyla ölçüp istenen uzunlukta kesen, LCD ekranlı ve sesli uyarılı bir Arduino sistemi."
+    },
+    "news": {
+      "title": "Android haber uygulaması",
+      "p": "NewsAPI.org ve Retrofit kullanan, kategorili ve makale görünümlü bir Java haber uygulaması."
+    }
+  },
+  "edu": {
+    "h": "Eğitim ve diller",
+    "msc": "<b>Yüksek Lisans, Bilgisayar Mühendisliği</b> (tezli)",
+    "msc_meta": "İstanbul Ticaret Üniversitesi · 2025 – günümüz",
+    "bsc": "<b>Lisans, Bilgisayar Mühendisliği</b>",
+    "bsc_meta": "İstanbul Ticaret Üniversitesi · 2021 – 2025",
+    "voc": "<b>Elektrik ve Elektronik</b>, 3 yıllık meslek programı",
+    "voc_meta": "Malik Sandal Polytechnic, Hindistan · 2011 – 2014",
+    "l_native_names": "Nepalce, Hintçe, Bhojpuri",
+    "l_native": "ana dil",
+    "l_en": "İngilizce",
+    "l_tr": "Türkçe",
+    "l_ur": "Urduca",
+    "l_de": "Almanca",
+    "l_de_level": "A1, öğreniyorum"
+  },
+  "contact": {
+    "h": "İletişim",
+    "p": "Bana ulaşmanın en hızlı yolu LinkedIn'den mesaj göndermek. Rehberlerimden birinde hata mı buldunuz? İlgili GitHub deposunda bir issue açın.",
+    "btn": "LinkedIn'den mesaj gönder"
+  },
+  "foot": {
+    "privacy": "Gizlilik",
+    "source": "Sitenin kaynak kodu",
+    "note": "Çerez yok, izleme yok. GitHub Pages üzerinde statik HTML.",
+    "home": "Ana sayfa"
+  },
+  "priv": {
+    "title": "Gizlilik · Mahammad Aarif Ansari",
+    "description": "Bu kişisel site neler topluyor: çerez yok, analiz yok, form yok. Site GitHub Pages'te barındırılıyor; GitHub güvenlik için ziyaretçi IP adreslerini kaydedebilir.",
+    "og_description": "Bu site çerez kullanmaz, analiz aracı çalıştırmaz ve form içermez.",
+    "h1": "Gizlilik",
+    "updated": "Son güncelleme:",
+    "date": "4 Aralık 2026",
+    "intro": "Bu, Mahammad Aarif Ansari'nin kişisel web sitesidir. Hesap, form, yorum veya ödeme içermeyen statik bir sitedir.",
+    "h_not": "Bu sitenin yapmadıkları",
+    "not1": "Çerez kullanmaz.",
+    "not2": "Analiz, reklam veya izleme betiği çalıştırmaz.",
+    "not3": "Başka sunuculardan hiçbir şey yüklemez: yazı tipleri, stiller ve betikler bu siteden gelir.",
+    "h_storage": "Tarayıcınızda saklananlar",
+    "storage": "Renk temasını değiştirirseniz seçiminiz (koyu, açık veya sistem) tarayıcınızın yerel depolamasında <code>theme</code> anahtarıyla saklanır. Cihazınızdan hiç çıkmaz. Site verilerini temizlediğinizde silinir.",
+    "h_hosting": "Barındırma",
+    "hosting": "Site GitHub Pages'te barındırılır. Ziyaret ettiğinizde GitHub, her web sunucusunda olduğu gibi IP adresinizi ve istek bilgilerini alır; bunları güvenlik ve hizmetin işletilmesi için kaydedebilir. Bu verilerin sorumlusu GitHub'dır. Ayrıntılar için <a href='https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection'>GitHub Pages veri toplama notuna</a> ve <a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>GitHub Genel Gizlilik Bildirimi'ne</a> bakın.",
+    "h_links": "Diğer sitelere bağlantılar",
+    "links": "LinkedIn, GitHub ve diğer projelerime verilen bağlantılar, kendi gizlilik politikaları olan sitelere gider.",
+    "h_contact": "İletişim",
+    "contact": "Bu sayfayla ilgili sorularınız için bana <a href='https://www.linkedin.com/in/mahammadaarif/'>LinkedIn</a> üzerinden mesaj gönderin."
+  },
+  "nf": {
+    "title": "Sayfa bulunamadı · Mahammad Aarif Ansari",
+    "description": "Bu sayfa yok. Sistem ve ağ yöneticisi Mahammad Aarif Ansari'nin ana sayfasına dönün veya AD Hybrid Lab kursunu açın.",
+    "h1": "Sayfa bulunamadı",
+    "p": "Bu adreste bir şey yok. Sayfa taşınmış olabilir ya da bağlantıda bir yazım hatası var.",
+    "home_label": "Ana sayfa",
+    "course_label": "AD Hybrid Lab kursu"
+  }
+}

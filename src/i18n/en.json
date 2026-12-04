@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "name": "English",
+    "og_locale": "en_US",
+    "course_path": "",
+    "title": "Mahammad Aarif Ansari · System &amp; Network Administrator",
+    "description": "Mahammad Aarif Ansari, system and network administrator in Istanbul: servers, campus networks, Active Directory, firewalls, backups and hands-on IT guides.",
+    "og_description": "Servers, campus networks, Active Directory, firewalls and backups at Istanbul Ticaret University, plus hands-on guides for what I set up.",
+    "og_image_alt": "A terminal window reading: whoami, Mahammad Aarif Ansari, system and network administrator."
+  },
+  "og": {
+    "role": "System & network administrator",
+    "line1": "servers · campus networks · Active Directory",
+    "line2": "firewalls · backups · self-hosted AI"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "home_aria": "Mahammad Aarif Ansari, home",
+    "nav_aria": "Sections",
+    "menu": "menu",
+    "lang_label": "Language",
+    "theme_dark": "dark",
+    "theme_light": "light",
+    "theme_system": "system",
+    "theme_aria": "Color theme: {cur}. Switch to {next}.",
+    "to_top": "Back to top"
+  },
+  "nav": {
+    "experience": "experience",
+    "skills": "skills",
+    "guides": "guides",
+    "infra": "infra",
+    "projects": "projects",
+    "contact": "contact"
+  },
+  "hero": {
+    "role": "System &amp; network administrator",
+    "location": "Istanbul, Türkiye",
+    "lede": "I run servers, the campus network and user access at Istanbul Ticaret University: routers, switches and firewalls, Windows Server and Active Directory, backups and recovery. I also host the university's AI assistants on its own servers, and I write hands-on guides for the things I set up.",
+    "btn_exp": "Experience"
+  },
+  "status": {
+    "aria": "Current role",
+    "service_label": "Service",
+    "service_desc": "system and network administration",
+    "loaded": "Istanbul Ticaret University, Department of IT",
+    "active_since": "since Jan 2022",
+    "role": "AI Engineer &amp; System Administrator, since Nov 2025",
+    "tasks": "servers · campus network · AD &amp; accounts · firewalls · backups · local AI",
+    "docs_after": ", a free Active Directory course"
+  },
+  "m": {
+    "jan": "Jan",
+    "jun": "Jun",
+    "jul": "Jul",
+    "sep": "Sep",
+    "nov": "Nov"
+  },
+  "exp": {
+    "h": "Experience",
+    "now": "now",
+    "j1": {
+      "title": "AI Engineer &amp; System Administrator",
+      "org": "Istanbul Ticaret University, Department of IT · Istanbul",
+      "b1": "Run the university's servers, campus network and IT systems across campuses: routers, switches, firewalls, wired and wireless networks.",
+      "b2": "Manage user accounts, permissions and access policies, and support staff endpoints remotely over RDP and remote support tools.",
+      "b3": "Keep systems secure and available: firewall rules, access control, bandwidth management, updates, backups, data recovery and disaster recovery planning.",
+      "b4": "Maintain the computer labs and university-wide platforms such as ERP and LMS, and train faculty and staff.",
+      "b5": "Host the university's AI services on its own servers, with no cloud AI APIs: a RAG knowledge assistant and TicaretGPT, a private assistant for staff.",
+      "b6": "Write Python automation for data processing, web scraping and document extraction."
+    },
+    "j2": {
+      "title": "IT Assistant",
+      "org": "Istanbul Ticaret University · alongside my Bachelor's studies",
+      "b1": "Designed and deployed the wired and wireless network for a new campus: routers, switches, firewalls and campus network services.",
+      "b2": "Set up a fully equipped computer lab on a secure network for internet access and local resource sharing.",
+      "b3": "Administered user accounts, permissions and access policies, and supported endpoints remotely over RDP.",
+      "b4": "Handled hardware and software upgrades, troubleshooting, backups, data recovery and disaster recovery planning.",
+      "b5": "Helped deploy the university-wide ERP and LMS and trained users on them."
+    },
+    "j3": {
+      "title": "IT Officer",
+      "org": "Helf Informatics · Kathmandu, Nepal",
+      "b1": "Deployed and maintained hospital software systems across several healthcare facilities.",
+      "b2": "Gave on-site technical support and trained medical staff on the software."
+    },
+    "j4": {
+      "title": "Junior Web Developer",
+      "org": "Brownfield Technologies · Birgunj, Nepal",
+      "b1": "Built responsive websites with HTML, CSS, JavaScript and PHP, including the backend and database work."
+    }
+  },
+  "skills": {
+    "h": "Skills",
+    "network": "network",
+    "systems": "systems",
+    "security": "security",
+    "operations": "operations",
+    "also": "; also",
+    "automation": "automation",
+    "local_ai": "local AI",
+    "web": "web",
+    "network_items": "<li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>VLANs</li><li>VPN</li><li>wired &amp; wireless deployment</li><li>network monitoring</li>",
+    "systems_items": "<li>Windows Server</li><li>Active Directory</li><li>Microsoft 365</li><li>Linux (Ubuntu, Kali)</li><li>macOS</li><li>ERP &amp; LMS platforms</li>",
+    "security_items": "<li>firewall rules</li><li>access control</li><li>endpoint security</li><li>anti-virus &amp; spam protection</li><li>vulnerability assessment</li>",
+    "operations_items": "<li>backup &amp; disaster recovery</li><li>user accounts &amp; permissions</li><li>helpdesk</li><li>remote support: RDP, TeamViewer, AnyDesk, RustDesk</li>",
+    "automation_items": "<li>Python</li><li>Bash</li><li>Docker</li><li>Git &amp; GitHub Actions</li>"
+  },
+  "guides": {
+    "h": "Guides",
+    "bar": "10 stages · 6 languages",
+    "intro": "A free, hands-on course: build on-premises Active Directory from scratch in a Hyper-V lab on your own PC, secure it, then connect it to Microsoft 365 with Entra Connect. Every stage has the commands to run, the output to expect, troubleshooting and a short quiz.",
+    "s1": "<b>Foundations:</b> IP, DNS, DHCP, ports, Windows Server and PowerShell basics",
+    "s2": "<b>Build the lab:</b> Hyper-V, NAT network, the VMs",
+    "s3": "<b>First domain controller:</b> forest, health checks, DNS, time sync",
+    "s4": "<b>Redundancy:</b> DHCP, a second DC, replication, sites",
+    "s5": "<b>Directory objects:</b> OUs, groups (AGDLP), users, delegation",
+    "s6": "<b>Clients and Group Policy:</b> domain join, GPOs, troubleshooting",
+    "s7": "<b>Local admin:</b> UAC and Windows LAPS",
+    "s8": "<b>Secure, back up, operate:</b> admin tiering, auditing, hardening",
+    "s9": "<b>Microsoft 365 hybrid:</b> Entra Connect Sync, licensing, mail DNS",
+    "s10": "<b>What comes next:</b> MFA, Conditional Access, hybrid join, Intune",
+    "avail": "Available in",
+    "open": "Open the course",
+    "source": "Source on GitHub"
+  },
+  "infra": {
+    "h": "Infrastructure work"
+  },
+  "tgpt": {
+    "tag": "in progress",
+    "meta": "2026 · Istanbul Ticaret University",
+    "p": "A private, ChatGPT-style assistant for university staff. It runs on university servers and is reachable only from the internal network, so nothing goes to an outside AI API.",
+    "b1": "vLLM serves a locally hosted model, with LibreChat as the chat interface behind nginx.",
+    "b2": "Staff sign in through a login service I wrote in Flask: Active Directory over LDAPS plus a one-time SMS code, handed to LibreChat over OIDC. Other internal tools can use the same sign-in.",
+    "b3": "API keys with per-key usage logs and rate limits.",
+    "diagram_aria": "Diagram: staff reach nginx, which serves LibreChat, which uses vLLM. LibreChat signs users in over OIDC through a Flask login service that checks Active Directory over LDAPS and sends an SMS code.",
+    "caption": "Sign-in and request path"
+  },
+  "rag": {
+    "title": "University AI Knowledge Assistant",
+    "meta": "since 2025 · Istanbul Ticaret University",
+    "p": "A RAG chatbot that answers admissions and policy questions only from verified university documents. Everything runs on university hardware: no data leaves, and there is no per-question cost."
+  },
+  "lab": {
+    "label": "home lab",
+    "title": "Google TV clean-up",
+    "p": "Managed a Google TV 14 set remotely over Wi-Fi ADB, without root: disabled 11 ad and tracking packages, each with a documented reason, after a full backup and with undo scripts for every change. Then added an AirPlay receiver and Jellyfin. My notes for this TV model were <a href='https://github.com/Gathin23/cleanyourtv/pull/3910'>merged into the open-source cleanyourtv project</a>."
+  },
+  "proj": {
+    "h": "Side projects",
+    "legend_public": "source is public",
+    "legend_private": "private or client code",
+    "vecta": {
+      "tag": "in development",
+      "p": "Fleet and driver management for taxi and patient-transport companies: dispatch, shifts, invoicing and driver compliance in one web app. White-label and multi-tenant, with one PostgreSQL database per company, role-based access, English and German, and 135+ automated API tests."
+    },
+    "schwaben": {
+      "tag": "preview",
+      "p": "Bilingual German and English website for a taxi company in Bavaria. The production build refuses to run while legally required company details are missing, and ships with a strict Content Security Policy and security headers."
+    },
+    "rehn": {
+      "p": "Multi-page showcase site for a luxury furniture maker, with collection galleries, product search and a contact form. I also set up SSL and deployed it to shared hosting."
+    },
+    "ms": {
+      "title": "User and role microservices",
+      "p": "Two .NET 8 services, users and roles, that talk to each other over HttpClient, with EF Core and response caching."
+    },
+    "aes": {
+      "title": "AES-128, step by step",
+      "p": "AES-128 in Python that prints the state after every round: key expansion, SubBytes, ShiftRows, MixColumns. Made for checking cryptography homework by hand."
+    },
+    "cyto": {
+      "title": "CytoDeep colony counter",
+      "p": "Counts bacterial colonies on a lab plate on its own: an Arduino opens the lid, a camera captures the plate, a Roboflow model counts the colonies and the app works out CFU/mL. A multi-user desktop app keeps the results in SQLite and writes reports."
+    },
+    "fiber": {
+      "title": "Fiber measuring and cutting machine",
+      "p": "Arduino system that measures fiber with a rotary encoder and cuts it to length, with an LCD and buzzer alerts."
+    },
+    "news": {
+      "title": "Android news app",
+      "p": "Java news reader on NewsAPI.org and Retrofit, with categories and article views."
+    }
+  },
+  "edu": {
+    "h": "Education and languages",
+    "msc": "<b>MSc, Computer Engineering</b> (with thesis)",
+    "msc_meta": "Istanbul Ticaret University · 2025 – now",
+    "bsc": "<b>BSc, Computer Engineering</b>",
+    "bsc_meta": "Istanbul Ticaret University · 2021 – 2025",
+    "voc": "<b>Electrical &amp; Electronics</b>, 3-year vocational programme",
+    "voc_meta": "Malik Sandal Polytechnic, India · 2011 – 2014",
+    "l_native_names": "Nepali, Hindi, Bhojpuri",
+    "l_native": "native",
+    "l_en": "English",
+    "l_tr": "Turkish",
+    "l_ur": "Urdu",
+    "l_de": "German",
+    "l_de_level": "A1, learning"
+  },
+  "contact": {
+    "h": "Contact",
+    "p": "The quickest way to reach me is a message on LinkedIn. Found a mistake in one of my guides? Open an issue on its GitHub repository.",
+    "btn": "Message me on LinkedIn"
+  },
+  "foot": {
+    "privacy": "Privacy",
+    "source": "Site source",
+    "note": "No cookies, no tracking. Static HTML on GitHub Pages.",
+    "home": "Home"
+  },
+  "priv": {
+    "title": "Privacy · Mahammad Aarif Ansari",
+    "description": "What this personal site collects: no cookies, no analytics and no forms. GitHub Pages hosts it and may log visitor IP addresses for security, as explained here.",
+    "og_description": "This site sets no cookies, runs no analytics and has no forms.",
+    "h1": "Privacy",
+    "updated": "Last updated",
+    "date": "4 December 2026",
+    "intro": "This is the personal website of Mahammad Aarif Ansari. It is a static site with no accounts, forms, comments or payments.",
+    "h_not": "What this site does not do",
+    "not1": "It sets no cookies.",
+    "not2": "It runs no analytics, ads or tracking scripts.",
+    "not3": "It loads nothing from other servers: fonts, styles and scripts all come from this site.",
+    "h_storage": "What is stored in your browser",
+    "storage": "If you change the color theme, your choice (dark, light or system) is saved in your browser's local storage under the key <code>theme</code>. It never leaves your device. Clearing your site data removes it.",
+    "h_hosting": "Hosting",
+    "hosting": "The site is hosted on GitHub Pages. When you visit, GitHub receives your IP address and request details, as with any web server, and may keep logs for security and to run the service. GitHub is the controller of that data. See the <a href='https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection'>GitHub Pages data collection note</a> and the <a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>GitHub General Privacy Statement</a>.",
+    "h_links": "Links to other sites",
+    "links": "Links to LinkedIn, GitHub and my other projects take you to sites with their own privacy policies.",
+    "h_contact": "Contact",
+    "contact": "Questions about this page: send me a message on <a href='https://www.linkedin.com/in/mahammadaarif/'>LinkedIn</a>."
+  },
+  "nf": {
+    "title": "Page not found · Mahammad Aarif Ansari",
+    "description": "This page does not exist. Go back to the home page of Mahammad Aarif Ansari, system and network administrator, or open the AD Hybrid Lab course.",
+    "h1": "Page not found",
+    "p": "There is nothing at this address. It may have moved, or the link has a typo.",
+    "home_label": "Home page",
+    "course_label": "AD Hybrid Lab course"
+  }
+}
