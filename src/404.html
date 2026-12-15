@@ -16,8 +16,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <script>{{@theme_script}}</script>
-<link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="{{@css}}">
+<script src="{{@js}}" defer></script>
 <script type="application/json" id="nf-i18n">{{@nf_json}}</script>
 </head>
 <body>
@@ -26,7 +26,7 @@
 <header class="top" id="top">
   <div class="wrap">
     <a class="brand" href="/" data-nf-href="home" aria-label="Mahammad Aarif Ansari"><span class="b-user">aarif</span><span class="b-host"><span class="b-at">@</span>sysadmin</span>:<span class="b-path">~</span>$</a>
-    <button class="theme-btn" type="button" data-dark="{{ui.theme_dark}}" data-light="{{ui.theme_light}}" data-system="{{ui.theme_system}}" data-aria="{{ui.theme_aria}}"><svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span class="theme-label">{{ui.theme_dark}}</span></button>
+    <button class="theme-btn" type="button" data-dark="{{ui.theme_dark}}" data-light="{{ui.theme_light}}" data-aria="{{ui.theme_aria}}" aria-label="{{ui.theme_dark}}"><svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
   </div>
 </header>
 

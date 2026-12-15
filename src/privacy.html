@@ -29,8 +29,8 @@
 <meta property="og:image:alt" content="{{meta.og_image_alt}}">
 <meta name="twitter:card" content="summary_large_image">
 <script>{{@theme_script}}</script>
-<link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="{{@css}}">
+<script src="{{@js}}" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">{{ui.skip}}</a>
@@ -44,14 +44,14 @@
 {{@langmenu}}
       </ul>
     </details>
-    <button class="theme-btn" type="button" data-dark="{{ui.theme_dark}}" data-light="{{ui.theme_light}}" data-system="{{ui.theme_system}}" data-aria="{{ui.theme_aria}}"><svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span class="theme-label">{{ui.theme_dark}}</span></button>
+    <button class="theme-btn" type="button" data-dark="{{ui.theme_dark}}" data-light="{{ui.theme_light}}" data-aria="{{ui.theme_aria}}" aria-label="{{ui.theme_dark}}"><svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
   </div>
 </header>
 
 <main id="main" class="page wrap" tabindex="-1">
   <p class="cmd" aria-hidden="true"><span class="ps1">~</span> $ cat privacy.txt</p>
   <h1>{{priv.h1}}</h1>
-  <p class="dim">{{priv.updated}} <time datetime="2026-12-04">{{priv.date}}</time></p>
+  <p class="dim">{{priv.updated}} <time datetime="2026-12-15">{{priv.date}}</time></p>
   <article>
     <p>{{priv.intro}}</p>
 

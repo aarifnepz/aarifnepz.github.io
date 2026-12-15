@@ -41,23 +41,6 @@
   --acc-ink: #ffffff;
   --glow: none;
 }
-@media (prefers-color-scheme: light) {
-  :root[data-theme="system"] {
-    color-scheme: light;
-    --bg: #ffffff;
-    --panel: #f4f4f4;
-    --line: #cfcfcf;
-    --ink: #1a1a1a;
-    --dim: #595959;
-    --green: #0b6e22;
-    --blue: #1450c4;
-    --cyan: #00626e;
-    --yellow: #775500;
-    --red: #b3161b;
-    --acc-ink: #ffffff;
-    --glow: none;
-  }
-}
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
 html {
@@ -140,8 +123,8 @@ code { font: inherit; color: var(--ink); background: var(--panel); border: 1px s
 .brand + .theme-btn, .brand + .lang { margin-left: auto; }
 .menu-btn .menu-label::before { content: "[ "; color: var(--dim); }
 .menu-btn .menu-label::after { content: " ]"; color: var(--dim); }
-/* theme icon: drawn like the language globe (16px, 2px stroke, accent color) */
-.theme-btn { display: inline-flex; align-items: center; gap: 6px; }
+/* theme button: icon only, drawn like the language globe (16px, 2px stroke, accent color) */
+.theme-btn { display: inline-flex; align-items: center; justify-content: center; width: 34px; padding: 0; }
 .theme-btn .theme-icon { width: 16px; height: 16px; flex: 0 0 16px; color: var(--acc); }
 
 /* language switcher: a native <details>, closed by site.js on outside click and Esc */
@@ -175,9 +158,6 @@ code { font: inherit; color: var(--ink); background: var(--panel); border: 1px s
   .nav.open ul { display: flex; }
   .nav a { padding: 10px 12px; }
   html.menu-open { overflow: hidden; }
-}
-@media (max-width: 600px) {
-  .theme-btn .theme-label { display: none; }
 }
 @media (max-width: 480px) {
   .brand .b-host { display: none; }

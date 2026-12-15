@@ -30,46 +30,33 @@
         if (themeBtn) {
           themeBtn.setAttribute("data-dark", t.theme_dark);
           themeBtn.setAttribute("data-light", t.theme_light);
-          themeBtn.setAttribute("data-system", t.theme_system);
           themeBtn.setAttribute("data-aria", t.theme_aria);
         }
       }
     } catch (e) { /* keep the English page */ }
   }
 
-  /* ---------- theme: dark -> light -> system ---------- */
-  var ORDER = ["dark", "light", "system"];
+  /* ---------- theme: dark (the default) or light ---------- */
   var metaTheme = document.querySelector('meta[name="theme-color"]');
 
-  function effective(theme) {
-    if (theme !== "system") return theme;
-    return window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-  }
   function paintTheme(theme) {
     root.dataset.theme = theme;
-    if (metaTheme) metaTheme.setAttribute("content", effective(theme) === "light" ? "#ffffff" : "#0c0c0c");
+    if (metaTheme) metaTheme.setAttribute("content", theme === "light" ? "#ffffff" : "#0c0c0c");
     if (themeBtn) {
-      var next = ORDER[(ORDER.indexOf(theme) + 1) % ORDER.length];
-      // labels come from the page's language (data-dark, data-light, data-system, data-aria)
+      // the button shows only an icon; this name is for screen readers, in the page's language
       var label = function (name) { return themeBtn.getAttribute("data-" + name) || name; };
       var aria = themeBtn.getAttribute("data-aria") || "Color theme: {cur}. Switch to {next}.";
-      themeBtn.querySelector(".theme-label").textContent = label(theme);
-      themeBtn.setAttribute("aria-label", aria.replace("{cur}", label(theme)).replace("{next}", label(next)));
+      themeBtn.setAttribute("aria-label",
+        aria.replace("{cur}", label(theme)).replace("{next}", label(theme === "light" ? "dark" : "light")));
     }
   }
-  var current = ORDER.indexOf(root.dataset.theme) >= 0 ? root.dataset.theme : "dark";
-  paintTheme(current);
+  paintTheme(root.dataset.theme === "light" ? "light" : "dark");
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
-      current = ORDER[(ORDER.indexOf(current) + 1) % ORDER.length];
-      paintTheme(current);
-      store("theme", current);
+      var next = root.dataset.theme === "light" ? "dark" : "light";
+      paintTheme(next);
+      store("theme", next);
     });
-  }
-  if (window.matchMedia) {
-    var mq = window.matchMedia("(prefers-color-scheme: light)");
-    var onScheme = function () { if (current === "system") paintTheme("system"); };
-    if (mq.addEventListener) mq.addEventListener("change", onScheme);
   }
 
   /* ---------- language switcher (<details>) ---------- */

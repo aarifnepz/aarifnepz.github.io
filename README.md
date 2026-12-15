@@ -13,7 +13,7 @@ src/index.html, src/privacy.html, src/404.html   templates with {{key}} placehol
 src/i18n/en.json, tr.json, de.json, ne.json, hi.json, bho.json   the text for each language
 ```
 
-After changing anything in `src/`, rebuild and commit the generated pages too:
+After changing anything in `src/` or `assets/`, rebuild and commit the generated pages too (the pages link `site.css` and `site.js` with a `?v=` hash of their content, so browsers pick up changes right away):
 
 ```bash
 python3 build.py
@@ -46,7 +46,7 @@ Then open http://localhost:8417/. Use a server rather than opening the files dir
 | `build.py` | Builds every language from `src/` |
 | `index.html`, `privacy.html`, `<lang>/` | Generated pages |
 | `404.html` | Generated, one page for all languages |
-| `assets/site.css` | All styles. Colors are tokens at the top, used the way a shell uses them (green prompt and ok, blue paths, cyan links, yellow dates and numbers, red errors); dark is the default, light and system are the other themes |
+| `assets/site.css` | All styles. Colors are tokens at the top, used the way a shell uses them (green prompt and ok, blue paths, cyan links, yellow dates and numbers, red errors); dark is the default, light is the other theme |
 | `assets/site.js` | 404 language, theme toggle, mobile menu, language menu, header state, back-to-top |
 | `icon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` | Icons |
 | `og.png`, `<lang>/og.png` | 1200 x 630 share images for LinkedIn and other link previews |

@@ -9,7 +9,7 @@ src/i18n/<lang>.json, then writes:
   404.html                            one page; site.js switches its language
   sitemap.xml                         with hreflang links between languages
 
-Run it after changing anything in src/:  python3 build.py
+Run it after changing anything in src/ or assets/:  python3 build.py
 Only the Python standard library is needed.
 """
 import base64
@@ -25,15 +25,20 @@ SITE = "https://aarifnepz.github.io"
 COURSE = SITE + "/ad-hybrid-lab-tutorial/"
 LANGS = ["en", "ne", "tr", "de", "hi", "bho"]  # menu order; the first one is served at /
 PAGES = ["index.html", "privacy.html"]
-LASTMOD = "2026-12-04"
+LASTMOD = "2026-12-15"
 
 # Applies the saved color theme before the page paints. The Content Security
 # Policy allows this one inline script by its hash, computed below.
-THEME_SCRIPT = ('try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark"||t==="system")'
+THEME_SCRIPT = ('try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")'
                 'document.documentElement.dataset.theme=t}catch(e){}')
 THEME_HASH = base64.b64encode(hashlib.sha256(THEME_SCRIPT.encode()).digest()).decode()
 CSP = ("default-src 'none'; script-src 'self' 'sha256-%s'; style-src 'self'; img-src 'self'; "
        "manifest-src 'self'; base-uri 'none'; form-action 'none'" % THEME_HASH)
+
+
+def asset(path):
+    """The file's address plus a hash of its content, so browsers never pair a new page with an old cached file."""
+    return f"/{path}?v={hashlib.sha256((ROOT / path).read_bytes()).hexdigest()[:8]}"
 
 
 def flatten(obj, prefix=""):
@@ -123,6 +128,8 @@ def main():
                 "@og_locale_alt": og_alt,
                 "@og_image": f"{SITE}{base(lang)}og.png",
                 "@csp": CSP,
+                "@css": asset("assets/site.css"),
+                "@js": asset("assets/site.js"),
                 "@theme_script": THEME_SCRIPT,
                 "@langmenu": menu,
                 "@footer_langs": footer_langs,
@@ -148,13 +155,15 @@ def main():
             "home_label": t["nf.home_label"], "course_label": t["nf.course_label"],
             "privacy_label": t["foot.privacy"], "skip": t["ui.skip"],
             "theme_dark": t["ui.theme_dark"], "theme_light": t["ui.theme_light"],
-            "theme_system": t["ui.theme_system"], "theme_aria": t["ui.theme_aria"],
+            "theme_aria": t["ui.theme_aria"],
             # links, applied to [data-nf-href] elements
             "home": base(lang), "course": COURSE + t["meta.course_path"], "privacy": base(lang) + "privacy.html",
         }
     values = dict(text["en"])
     values.update({
         "@csp": CSP,
+        "@css": asset("assets/site.css"),
+        "@js": asset("assets/site.js"),
         "@theme_script": THEME_SCRIPT,
         "@course_url": COURSE,
         # raw JSON inside <script type="application/json">: only "</" needs care
