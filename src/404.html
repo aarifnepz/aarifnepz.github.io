@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="{{@csp}}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0b0c0b">
+<meta name="theme-color" content="#0c0c0c">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -25,13 +25,13 @@
 
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="/" data-nf-href="home" aria-label="Mahammad Aarif Ansari"><span class="b-user">aarif</span><span class="b-host"><span class="b-at">@</span>sysadmin</span><span class="b-path">:~$</span></a>
+    <a class="brand" href="/" data-nf-href="home" aria-label="Mahammad Aarif Ansari"><span class="b-user">aarif</span><span class="b-host"><span class="b-at">@</span>sysadmin</span>:<span class="b-path">~</span>$</a>
     <button class="theme-btn" type="button" data-dark="{{ui.theme_dark}}" data-light="{{ui.theme_light}}" data-system="{{ui.theme_system}}" data-aria="{{ui.theme_aria}}"><svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span class="theme-label">{{ui.theme_dark}}</span></button>
   </div>
 </header>
 
 <main id="main" class="page wrap" tabindex="-1">
-  <p class="cmd" aria-hidden="true"><span class="ps1">~ $</span> cd <span data-missing-path>/</span></p>
+  <p class="cmd" aria-hidden="true"><span class="ps1">~</span> $ cd <span data-missing-path>/</span></p>
   <p class="err" lang="en">bash: cd: no such file or directory</p>
   <h1 data-nf="h1">{{nf.h1}}</h1>
   <p data-nf="p">{{nf.p}}</p>

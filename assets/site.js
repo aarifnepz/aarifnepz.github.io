@@ -47,7 +47,7 @@
   }
   function paintTheme(theme) {
     root.dataset.theme = theme;
-    if (metaTheme) metaTheme.setAttribute("content", effective(theme) === "light" ? "#f3efe4" : "#0b0c0b");
+    if (metaTheme) metaTheme.setAttribute("content", effective(theme) === "light" ? "#ffffff" : "#0c0c0c");
     if (themeBtn) {
       var next = ORDER[(ORDER.indexOf(theme) + 1) % ORDER.length];
       // labels come from the page's language (data-dark, data-light, data-system, data-aria)
